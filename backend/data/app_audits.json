@@ -1,0 +1,907 @@
+[
+  {
+    "id": "158dfa86-e631-45e4-b411-bf3ea66327de",
+    "user_created_time_utc": "2026-04-03T17:08:35.510170+00:00",
+    "user_created_time_ist": "2026-04-03T22:38:35.510170+05:30",
+    "created_by": "admin",
+    "created_username": "admin",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION_LOGIN",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LOGIN_SUCCESS",
+    "actions_performed_by_user": "User login success",
+    "details": {}
+  },
+  {
+    "id": "6b814328-e313-445b-864c-35574e552dcd",
+    "user_created_time_utc": "2026-04-03T17:02:44.725682+00:00",
+    "user_created_time_ist": "2026-04-03T22:32:44.725682+05:30",
+    "created_by": "admin",
+    "created_username": "entra-scim-lab-user",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "SCENARIO_003_LAUNCHED",
+    "actions_performed_by_user": "Launched Scenario 003 SCIM provisioning lab",
+    "details": {
+      "scenario": {
+        "code": "scenario_003_scim_provisioning_failure",
+        "title": "SCIM Provisioning Failing: Entra \u2192 OCI Identity Domains",
+        "category": "IAM Domains",
+        "level": "Medium",
+        "status": "Ready",
+        "points": 10,
+        "required_access": {
+          "oci": "Identity domain administrator role",
+          "azure": "Global Administrator or Cloud Application Administrator or Application Administrator"
+        },
+        "systems": [
+          "OCI IAM Identity Domain",
+          "Microsoft Entra Enterprise Application"
+        ],
+        "oracle_documented_break_options": [
+          "Wrong Tenant URL",
+          "Wrong secret token",
+          "Users/groups not assigned",
+          "Provisioning not started"
+        ],
+        "success_target_username": "entra-scim-lab-user",
+        "validation_mode": "OCI_USER_EXISTS"
+      },
+      "status": "STARTED",
+      "hint": {
+        "problem_statement": "SCIM provisioning from Entra to OCI Identity Domains is failing.",
+        "what_to_check": [
+          "Provisioning Mode must be Automatic",
+          "Tenant URL must end with /admin/v1",
+          "Secret token must be base64(clientID:clientSecret)",
+          "Users/groups must be assigned",
+          "Provisioning must be started"
+        ],
+        "expected_fix": "Fix the pre-broken provisioning configuration in Entra and ensure the target user appears in OCI."
+      },
+      "azure_links": {
+        "portal": "https://portal.azure.com"
+      }
+    }
+  },
+  {
+    "id": "72ced54d-1841-4664-abd7-6a208bab3525",
+    "user_created_time_utc": "2026-04-03T17:02:36.273913+00:00",
+    "user_created_time_ist": "2026-04-03T22:32:36.273913+05:30",
+    "created_by": "admin",
+    "created_username": "entra-scim-lab-user",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "SCENARIO_003_LAUNCHED",
+    "actions_performed_by_user": "Launched Scenario 003 SCIM provisioning lab",
+    "details": {
+      "scenario": {
+        "code": "scenario_003_scim_provisioning_failure",
+        "title": "SCIM Provisioning Failing: Entra \u2192 OCI Identity Domains",
+        "category": "IAM Domains",
+        "level": "Medium",
+        "status": "Ready",
+        "points": 10,
+        "required_access": {
+          "oci": "Identity domain administrator role",
+          "azure": "Global Administrator or Cloud Application Administrator or Application Administrator"
+        },
+        "systems": [
+          "OCI IAM Identity Domain",
+          "Microsoft Entra Enterprise Application"
+        ],
+        "oracle_documented_break_options": [
+          "Wrong Tenant URL",
+          "Wrong secret token",
+          "Users/groups not assigned",
+          "Provisioning not started"
+        ],
+        "success_target_username": "entra-scim-lab-user",
+        "validation_mode": "OCI_USER_EXISTS"
+      },
+      "status": "STARTED",
+      "hint": {
+        "problem_statement": "SCIM provisioning from Entra to OCI Identity Domains is failing.",
+        "what_to_check": [
+          "Provisioning Mode must be Automatic",
+          "Tenant URL must end with /admin/v1",
+          "Secret token must be base64(clientID:clientSecret)",
+          "Users/groups must be assigned",
+          "Provisioning must be started"
+        ],
+        "expected_fix": "Fix the pre-broken provisioning configuration in Entra and ensure the target user appears in OCI."
+      },
+      "azure_links": {
+        "portal": "https://portal.azure.com"
+      }
+    }
+  },
+  {
+    "id": "13b73f1f-0169-4a59-9d35-242e79be9f70",
+    "user_created_time_utc": "2026-04-03T17:02:36.107076+00:00",
+    "user_created_time_ist": "2026-04-03T22:32:36.107076+05:30",
+    "created_by": "admin",
+    "created_username": "entra-scim-lab-user",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "SCENARIO_003_LAUNCHED",
+    "actions_performed_by_user": "Launched Scenario 003 SCIM provisioning lab",
+    "details": {
+      "scenario": {
+        "code": "scenario_003_scim_provisioning_failure",
+        "title": "SCIM Provisioning Failing: Entra \u2192 OCI Identity Domains",
+        "category": "IAM Domains",
+        "level": "Medium",
+        "status": "Ready",
+        "points": 10,
+        "required_access": {
+          "oci": "Identity domain administrator role",
+          "azure": "Global Administrator or Cloud Application Administrator or Application Administrator"
+        },
+        "systems": [
+          "OCI IAM Identity Domain",
+          "Microsoft Entra Enterprise Application"
+        ],
+        "oracle_documented_break_options": [
+          "Wrong Tenant URL",
+          "Wrong secret token",
+          "Users/groups not assigned",
+          "Provisioning not started"
+        ],
+        "success_target_username": "entra-scim-lab-user",
+        "validation_mode": "OCI_USER_EXISTS"
+      },
+      "status": "STARTED",
+      "hint": {
+        "problem_statement": "SCIM provisioning from Entra to OCI Identity Domains is failing.",
+        "what_to_check": [
+          "Provisioning Mode must be Automatic",
+          "Tenant URL must end with /admin/v1",
+          "Secret token must be base64(clientID:clientSecret)",
+          "Users/groups must be assigned",
+          "Provisioning must be started"
+        ],
+        "expected_fix": "Fix the pre-broken provisioning configuration in Entra and ensure the target user appears in OCI."
+      },
+      "azure_links": {
+        "portal": "https://portal.azure.com"
+      }
+    }
+  },
+  {
+    "id": "5e4ed60e-ef39-485c-8260-3b0c458eccc3",
+    "user_created_time_utc": "2026-04-03T17:02:35.657771+00:00",
+    "user_created_time_ist": "2026-04-03T22:32:35.657771+05:30",
+    "created_by": "admin",
+    "created_username": "entra-scim-lab-user",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "SCENARIO_003_LAUNCHED",
+    "actions_performed_by_user": "Launched Scenario 003 SCIM provisioning lab",
+    "details": {
+      "scenario": {
+        "code": "scenario_003_scim_provisioning_failure",
+        "title": "SCIM Provisioning Failing: Entra \u2192 OCI Identity Domains",
+        "category": "IAM Domains",
+        "level": "Medium",
+        "status": "Ready",
+        "points": 10,
+        "required_access": {
+          "oci": "Identity domain administrator role",
+          "azure": "Global Administrator or Cloud Application Administrator or Application Administrator"
+        },
+        "systems": [
+          "OCI IAM Identity Domain",
+          "Microsoft Entra Enterprise Application"
+        ],
+        "oracle_documented_break_options": [
+          "Wrong Tenant URL",
+          "Wrong secret token",
+          "Users/groups not assigned",
+          "Provisioning not started"
+        ],
+        "success_target_username": "entra-scim-lab-user",
+        "validation_mode": "OCI_USER_EXISTS"
+      },
+      "status": "STARTED",
+      "hint": {
+        "problem_statement": "SCIM provisioning from Entra to OCI Identity Domains is failing.",
+        "what_to_check": [
+          "Provisioning Mode must be Automatic",
+          "Tenant URL must end with /admin/v1",
+          "Secret token must be base64(clientID:clientSecret)",
+          "Users/groups must be assigned",
+          "Provisioning must be started"
+        ],
+        "expected_fix": "Fix the pre-broken provisioning configuration in Entra and ensure the target user appears in OCI."
+      },
+      "azure_links": {
+        "portal": "https://portal.azure.com"
+      }
+    }
+  },
+  {
+    "id": "e2c65433-9510-47db-a67f-562d769828d7",
+    "user_created_time_utc": "2026-04-03T17:02:34.957001+00:00",
+    "user_created_time_ist": "2026-04-03T22:32:34.957001+05:30",
+    "created_by": "admin",
+    "created_username": "entra-scim-lab-user",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "SCENARIO_003_LAUNCHED",
+    "actions_performed_by_user": "Launched Scenario 003 SCIM provisioning lab",
+    "details": {
+      "scenario": {
+        "code": "scenario_003_scim_provisioning_failure",
+        "title": "SCIM Provisioning Failing: Entra \u2192 OCI Identity Domains",
+        "category": "IAM Domains",
+        "level": "Medium",
+        "status": "Ready",
+        "points": 10,
+        "required_access": {
+          "oci": "Identity domain administrator role",
+          "azure": "Global Administrator or Cloud Application Administrator or Application Administrator"
+        },
+        "systems": [
+          "OCI IAM Identity Domain",
+          "Microsoft Entra Enterprise Application"
+        ],
+        "oracle_documented_break_options": [
+          "Wrong Tenant URL",
+          "Wrong secret token",
+          "Users/groups not assigned",
+          "Provisioning not started"
+        ],
+        "success_target_username": "entra-scim-lab-user",
+        "validation_mode": "OCI_USER_EXISTS"
+      },
+      "status": "STARTED",
+      "hint": {
+        "problem_statement": "SCIM provisioning from Entra to OCI Identity Domains is failing.",
+        "what_to_check": [
+          "Provisioning Mode must be Automatic",
+          "Tenant URL must end with /admin/v1",
+          "Secret token must be base64(clientID:clientSecret)",
+          "Users/groups must be assigned",
+          "Provisioning must be started"
+        ],
+        "expected_fix": "Fix the pre-broken provisioning configuration in Entra and ensure the target user appears in OCI."
+      },
+      "azure_links": {
+        "portal": "https://portal.azure.com"
+      }
+    }
+  },
+  {
+    "id": "89803c7f-bc7e-4c72-be1c-afb87356bdc8",
+    "user_created_time_utc": "2026-04-03T17:02:23.200388+00:00",
+    "user_created_time_ist": "2026-04-03T22:32:23.200388+05:30",
+    "created_by": "admin",
+    "created_username": "entra-scim-lab-user",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "FAILED",
+    "event_name": "SCENARIO_003_VALIDATED",
+    "actions_performed_by_user": "Validated Scenario 003 against OCI Identity Domains",
+    "details": {
+      "session": {
+        "scenario": {
+          "code": "scenario_003_scim_provisioning_failure",
+          "title": "SCIM Provisioning Failing: Entra \u2192 OCI Identity Domains",
+          "category": "IAM Domains",
+          "level": "Medium",
+          "status": "Ready",
+          "points": 10,
+          "required_access": {
+            "oci": "Identity domain administrator role",
+            "azure": "Global Administrator or Cloud Application Administrator or Application Administrator"
+          },
+          "systems": [
+            "OCI IAM Identity Domain",
+            "Microsoft Entra Enterprise Application"
+          ],
+          "oracle_documented_break_options": [
+            "Wrong Tenant URL",
+            "Wrong secret token",
+            "Users/groups not assigned",
+            "Provisioning not started"
+          ],
+          "success_target_username": "entra-scim-lab-user",
+          "validation_mode": "OCI_USER_EXISTS"
+        },
+        "status": "STARTED",
+        "hint": {
+          "problem_statement": "SCIM provisioning from Entra to OCI Identity Domains is failing.",
+          "what_to_check": [
+            "Provisioning Mode must be Automatic",
+            "Tenant URL must end with /admin/v1",
+            "Secret token must be base64(clientID:clientSecret)",
+            "Users/groups must be assigned",
+            "Provisioning must be started"
+          ],
+          "expected_fix": "Fix the pre-broken provisioning configuration in Entra and ensure the target user appears in OCI."
+        },
+        "azure_links": {
+          "portal": "https://portal.azure.com"
+        }
+      },
+      "validation": {
+        "success": false,
+        "expected_username": "entra-scim-lab-user",
+        "oci_user": null
+      }
+    }
+  },
+  {
+    "id": "29afe820-aff2-4efd-8916-54d96d0e24ec",
+    "user_created_time_utc": "2026-04-03T17:02:12.196506+00:00",
+    "user_created_time_ist": "2026-04-03T22:32:12.196506+05:30",
+    "created_by": "admin",
+    "created_username": "entra-scim-lab-user",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "SCENARIO_003_LAUNCHED",
+    "actions_performed_by_user": "Launched Scenario 003 SCIM provisioning lab",
+    "details": {
+      "scenario": {
+        "code": "scenario_003_scim_provisioning_failure",
+        "title": "SCIM Provisioning Failing: Entra \u2192 OCI Identity Domains",
+        "category": "IAM Domains",
+        "level": "Medium",
+        "status": "Ready",
+        "points": 10,
+        "required_access": {
+          "oci": "Identity domain administrator role",
+          "azure": "Global Administrator or Cloud Application Administrator or Application Administrator"
+        },
+        "systems": [
+          "OCI IAM Identity Domain",
+          "Microsoft Entra Enterprise Application"
+        ],
+        "oracle_documented_break_options": [
+          "Wrong Tenant URL",
+          "Wrong secret token",
+          "Users/groups not assigned",
+          "Provisioning not started"
+        ],
+        "success_target_username": "entra-scim-lab-user",
+        "validation_mode": "OCI_USER_EXISTS"
+      },
+      "status": "STARTED",
+      "hint": {
+        "problem_statement": "SCIM provisioning from Entra to OCI Identity Domains is failing.",
+        "what_to_check": [
+          "Provisioning Mode must be Automatic",
+          "Tenant URL must end with /admin/v1",
+          "Secret token must be base64(clientID:clientSecret)",
+          "Users/groups must be assigned",
+          "Provisioning must be started"
+        ],
+        "expected_fix": "Fix the pre-broken provisioning configuration in Entra and ensure the target user appears in OCI."
+      },
+      "azure_links": {
+        "portal": "https://portal.azure.com"
+      }
+    }
+  },
+  {
+    "id": "748fd9af-036f-4e70-bffa-67acd70b7ce9",
+    "user_created_time_utc": "2026-04-03T17:02:11.690469+00:00",
+    "user_created_time_ist": "2026-04-03T22:32:11.690469+05:30",
+    "created_by": "admin",
+    "created_username": "entra-scim-lab-user",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "SCENARIO_003_LAUNCHED",
+    "actions_performed_by_user": "Launched Scenario 003 SCIM provisioning lab",
+    "details": {
+      "scenario": {
+        "code": "scenario_003_scim_provisioning_failure",
+        "title": "SCIM Provisioning Failing: Entra \u2192 OCI Identity Domains",
+        "category": "IAM Domains",
+        "level": "Medium",
+        "status": "Ready",
+        "points": 10,
+        "required_access": {
+          "oci": "Identity domain administrator role",
+          "azure": "Global Administrator or Cloud Application Administrator or Application Administrator"
+        },
+        "systems": [
+          "OCI IAM Identity Domain",
+          "Microsoft Entra Enterprise Application"
+        ],
+        "oracle_documented_break_options": [
+          "Wrong Tenant URL",
+          "Wrong secret token",
+          "Users/groups not assigned",
+          "Provisioning not started"
+        ],
+        "success_target_username": "entra-scim-lab-user",
+        "validation_mode": "OCI_USER_EXISTS"
+      },
+      "status": "STARTED",
+      "hint": {
+        "problem_statement": "SCIM provisioning from Entra to OCI Identity Domains is failing.",
+        "what_to_check": [
+          "Provisioning Mode must be Automatic",
+          "Tenant URL must end with /admin/v1",
+          "Secret token must be base64(clientID:clientSecret)",
+          "Users/groups must be assigned",
+          "Provisioning must be started"
+        ],
+        "expected_fix": "Fix the pre-broken provisioning configuration in Entra and ensure the target user appears in OCI."
+      },
+      "azure_links": {
+        "portal": "https://portal.azure.com"
+      }
+    }
+  },
+  {
+    "id": "d2c82913-f5b8-4c50-a9cf-ec278bf6c519",
+    "user_created_time_utc": "2026-04-03T17:02:11.024607+00:00",
+    "user_created_time_ist": "2026-04-03T22:32:11.024607+05:30",
+    "created_by": "admin",
+    "created_username": "entra-scim-lab-user",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "SCENARIO_003_LAUNCHED",
+    "actions_performed_by_user": "Launched Scenario 003 SCIM provisioning lab",
+    "details": {
+      "scenario": {
+        "code": "scenario_003_scim_provisioning_failure",
+        "title": "SCIM Provisioning Failing: Entra \u2192 OCI Identity Domains",
+        "category": "IAM Domains",
+        "level": "Medium",
+        "status": "Ready",
+        "points": 10,
+        "required_access": {
+          "oci": "Identity domain administrator role",
+          "azure": "Global Administrator or Cloud Application Administrator or Application Administrator"
+        },
+        "systems": [
+          "OCI IAM Identity Domain",
+          "Microsoft Entra Enterprise Application"
+        ],
+        "oracle_documented_break_options": [
+          "Wrong Tenant URL",
+          "Wrong secret token",
+          "Users/groups not assigned",
+          "Provisioning not started"
+        ],
+        "success_target_username": "entra-scim-lab-user",
+        "validation_mode": "OCI_USER_EXISTS"
+      },
+      "status": "STARTED",
+      "hint": {
+        "problem_statement": "SCIM provisioning from Entra to OCI Identity Domains is failing.",
+        "what_to_check": [
+          "Provisioning Mode must be Automatic",
+          "Tenant URL must end with /admin/v1",
+          "Secret token must be base64(clientID:clientSecret)",
+          "Users/groups must be assigned",
+          "Provisioning must be started"
+        ],
+        "expected_fix": "Fix the pre-broken provisioning configuration in Entra and ensure the target user appears in OCI."
+      },
+      "azure_links": {
+        "portal": "https://portal.azure.com"
+      }
+    }
+  },
+  {
+    "id": "2cb29967-ff4e-4097-a99f-1086d97fd059",
+    "user_created_time_utc": "2026-04-03T17:02:10.183090+00:00",
+    "user_created_time_ist": "2026-04-03T22:32:10.183090+05:30",
+    "created_by": "admin",
+    "created_username": "entra-scim-lab-user",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "SCENARIO_003_LAUNCHED",
+    "actions_performed_by_user": "Launched Scenario 003 SCIM provisioning lab",
+    "details": {
+      "scenario": {
+        "code": "scenario_003_scim_provisioning_failure",
+        "title": "SCIM Provisioning Failing: Entra \u2192 OCI Identity Domains",
+        "category": "IAM Domains",
+        "level": "Medium",
+        "status": "Ready",
+        "points": 10,
+        "required_access": {
+          "oci": "Identity domain administrator role",
+          "azure": "Global Administrator or Cloud Application Administrator or Application Administrator"
+        },
+        "systems": [
+          "OCI IAM Identity Domain",
+          "Microsoft Entra Enterprise Application"
+        ],
+        "oracle_documented_break_options": [
+          "Wrong Tenant URL",
+          "Wrong secret token",
+          "Users/groups not assigned",
+          "Provisioning not started"
+        ],
+        "success_target_username": "entra-scim-lab-user",
+        "validation_mode": "OCI_USER_EXISTS"
+      },
+      "status": "STARTED",
+      "hint": {
+        "problem_statement": "SCIM provisioning from Entra to OCI Identity Domains is failing.",
+        "what_to_check": [
+          "Provisioning Mode must be Automatic",
+          "Tenant URL must end with /admin/v1",
+          "Secret token must be base64(clientID:clientSecret)",
+          "Users/groups must be assigned",
+          "Provisioning must be started"
+        ],
+        "expected_fix": "Fix the pre-broken provisioning configuration in Entra and ensure the target user appears in OCI."
+      },
+      "azure_links": {
+        "portal": "https://portal.azure.com"
+      }
+    }
+  },
+  {
+    "id": "e2eb4797-4710-482f-8d87-1b4047538164",
+    "user_created_time_utc": "2026-04-03T17:01:52.265837+00:00",
+    "user_created_time_ist": "2026-04-03T22:31:52.265837+05:30",
+    "created_by": "admin",
+    "created_username": "admin",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION_LOGIN",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LOGIN_SUCCESS",
+    "actions_performed_by_user": "User login success",
+    "details": {}
+  },
+  {
+    "id": "fd1b4c40-e476-4013-b4e1-d2d8a865da56",
+    "user_created_time_utc": "2026-04-03T16:58:22.650456+00:00",
+    "user_created_time_ist": "2026-04-03T22:28:22.650456+05:30",
+    "created_by": "admin",
+    "created_username": "admin-linuxbasicslab-8039@oracle.com",
+    "lab_name": "Linux Basics Lab",
+    "lab_end_time": "2026-04-03T16:58:22.650420+00:00",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LAB_TERMINATED",
+    "actions_performed_by_user": "Terminated lab Linux Basics Lab",
+    "details": {
+      "status": "STARTED",
+      "lab_slug": "linux-basics-lab",
+      "lab_name": "Linux Basics Lab",
+      "oci_temp_user_id": "109597bd8c6d4013a62a740b7ee5b86d",
+      "oci_username": "admin-linuxbasicslab-8039@oracle.com",
+      "oci_password": "1F636aOxSV8siSv_",
+      "console_url": "https://cloud.oracle.com/",
+      "expires_at": "2026-04-03T17:28:14.122010+00:00",
+      "ttl_minutes": 30,
+      "points_awarded": 0,
+      "validated": false,
+      "started_at": "2026-04-03T16:58:14.122091+00:00"
+    }
+  },
+  {
+    "id": "7e99b429-5c87-4152-8020-9d3676fb8a64",
+    "user_created_time_utc": "2026-04-03T16:58:14.124713+00:00",
+    "user_created_time_ist": "2026-04-03T22:28:14.124713+05:30",
+    "created_by": "admin",
+    "created_username": "admin-linuxbasicslab-8039@oracle.com",
+    "lab_name": "Linux Basics Lab",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LAB_STARTED",
+    "actions_performed_by_user": "Started lab Linux Basics Lab",
+    "details": {
+      "status": "STARTED",
+      "lab_slug": "linux-basics-lab",
+      "lab_name": "Linux Basics Lab",
+      "oci_temp_user_id": "109597bd8c6d4013a62a740b7ee5b86d",
+      "oci_username": "admin-linuxbasicslab-8039@oracle.com",
+      "oci_password": "1F636aOxSV8siSv_",
+      "console_url": "https://cloud.oracle.com/",
+      "expires_at": "2026-04-03T17:28:14.122010+00:00",
+      "ttl_minutes": 30,
+      "points_awarded": 0,
+      "validated": false,
+      "started_at": "2026-04-03T16:58:14.122091+00:00"
+    }
+  },
+  {
+    "id": "5ccf75bf-e282-4e9f-a5cc-93cdde877867",
+    "user_created_time_utc": "2026-04-03T16:53:55.574877+00:00",
+    "user_created_time_ist": "2026-04-03T22:23:55.574877+05:30",
+    "created_by": "admin",
+    "created_username": "admin",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION_LOGIN",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LOGIN_SUCCESS",
+    "actions_performed_by_user": "User login success",
+    "details": {}
+  },
+  {
+    "id": "20e26936-c1fb-46fb-92d0-1705ee3e85a0",
+    "user_created_time_utc": "2026-04-03T14:24:01.166857+00:00",
+    "user_created_time_ist": "2026-04-03T19:54:01.166857+05:30",
+    "created_by": "admin",
+    "created_username": "admin-linuxbasicslab-2567@oracle.com",
+    "lab_name": "Linux Basics Lab",
+    "lab_end_time": "2026-04-03T14:24:01.166821+00:00",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LAB_TERMINATED",
+    "actions_performed_by_user": "Terminated lab Linux Basics Lab",
+    "details": {
+      "status": "STARTED",
+      "lab_slug": "linux-basics-lab",
+      "lab_name": "Linux Basics Lab",
+      "oci_temp_user_id": "b3aa04f600f0470fb78d923400daa82f",
+      "oci_username": "admin-linuxbasicslab-2567@oracle.com",
+      "oci_password": "ia8eTTnxt51ZMFqW@",
+      "console_url": "https://cloud.oracle.com/",
+      "expires_at": "2026-04-03T14:48:53.075783+00:00",
+      "ttl_minutes": 30,
+      "points_awarded": 10,
+      "validated": true,
+      "started_at": "2026-04-03T14:18:53.075846+00:00"
+    }
+  },
+  {
+    "id": "6b22719c-7b52-43b4-b295-34adc53abdd1",
+    "user_created_time_utc": "2026-04-03T14:23:50.178888+00:00",
+    "user_created_time_ist": "2026-04-03T19:53:50.178888+05:30",
+    "created_by": "admin",
+    "created_username": "reallabtestuser",
+    "lab_name": "Linux Basics Lab",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LAB_SUBMIT_SUCCESS",
+    "actions_performed_by_user": "Validated task in Linux Basics Lab",
+    "details": {
+      "session": {
+        "status": "STARTED",
+        "lab_slug": "linux-basics-lab",
+        "lab_name": "Linux Basics Lab",
+        "oci_temp_user_id": "b3aa04f600f0470fb78d923400daa82f",
+        "oci_username": "admin-linuxbasicslab-2567@oracle.com",
+        "oci_password": "ia8eTTnxt51ZMFqW@",
+        "console_url": "https://cloud.oracle.com/",
+        "expires_at": "2026-04-03T14:48:53.075783+00:00",
+        "ttl_minutes": 30,
+        "points_awarded": 10,
+        "validated": true,
+        "started_at": "2026-04-03T14:18:53.075846+00:00"
+      },
+      "verified_user": {
+        "idcsCreatedBy": {
+          "type": "User",
+          "display": "Lab User",
+          "value": "b3aa04f600f0470fb78d923400daa82f",
+          "ocid": "ocid1.user.oc1..aaaaaaaajivuzrz75imlxcxnd5eaif6qutr7rf57xeenatwoivqknm63pxca",
+          "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Users/b3aa04f600f0470fb78d923400daa82f"
+        },
+        "id": "8a738b955b8b48eeb656e63b5ffeed33",
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:user:User": {
+          "isFederatedUser": false,
+          "preferredUiLandingPage": "MyApps"
+        },
+        "meta": {
+          "created": "2026-04-03T14:23:30.425Z",
+          "lastModified": "2026-04-03T14:23:30.425Z",
+          "version": "6ed5b262a65542d9a199e7489be571d4",
+          "resourceType": "User",
+          "location": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Users/8a738b955b8b48eeb656e63b5ffeed33"
+        },
+        "active": true,
+        "displayName": "user",
+        "idcsLastModifiedBy": {
+          "value": "b3aa04f600f0470fb78d923400daa82f",
+          "display": "Lab User",
+          "ocid": "ocid1.user.oc1..aaaaaaaajivuzrz75imlxcxnd5eaif6qutr7rf57xeenatwoivqknm63pxca",
+          "type": "User",
+          "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Users/b3aa04f600f0470fb78d923400daa82f"
+        },
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:userState:User": {
+          "locked": {
+            "on": false
+          }
+        },
+        "name": {
+          "familyName": "user",
+          "formatted": "user"
+        },
+        "ocid": "ocid1.user.oc1..aaaaaaaa6vxgnm673okxgc2idanmypu7yrmizm6bidiqgftzc4yhfsgoi43a",
+        "userName": "reallabtestuser",
+        "emails": [
+          {
+            "primary": false,
+            "value": "reallabtestuser@oracle.com",
+            "type": "recovery",
+            "secondary": false,
+            "verified": false
+          },
+          {
+            "primary": true,
+            "value": "reallabtestuser@oracle.com",
+            "type": "work",
+            "secondary": false,
+            "verified": false
+          }
+        ],
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:OCITags": {
+          "definedTags": [
+            {
+              "key": "CreatedBy",
+              "namespace": "Oracle-Tags",
+              "value": "idcs-support/admin-linuxbasicslab-2567@oracle.com"
+            },
+            {
+              "key": "CreatedOn",
+              "namespace": "Oracle-Tags",
+              "value": "2026-04-03T14:23:30.406Z"
+            }
+          ]
+        },
+        "schemas": [
+          "urn:ietf:params:scim:schemas:core:2.0:User",
+          "urn:ietf:params:scim:schemas:oracle:idcs:extension:userState:User",
+          "urn:ietf:params:scim:schemas:oracle:idcs:extension:OCITags",
+          "urn:ietf:params:scim:schemas:oracle:idcs:extension:user:User"
+        ],
+        "domainOcid": "ocid1.domain.oc1..aaaaaaaab65uvpdkjs4jedzi4hvymelrwf2f35pnu4jieosipn22jfq7swka",
+        "compartmentOcid": "ocid1.compartment.oc1..aaaaaaaamfqjfraumms22eyc4np6tl44muu72lpj3ibzudjzzbyejzylw7uq",
+        "tenancyOcid": "ocid1.tenancy.oc1..aaaaaaaapkl5dj75iocq3wmahpiqr5h7kkhsdbhchplf24mfj6sjg2kiijaa",
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:capabilities:User": {
+          "canUseApiKeys": true,
+          "canUseAuthTokens": true,
+          "canUseConsolePassword": true,
+          "canUseCustomerSecretKeys": true,
+          "canUseOAuth2ClientCredentials": true,
+          "canUseSmtpCredentials": true,
+          "canUseDbCredentials": true
+        }
+      }
+    }
+  },
+  {
+    "id": "a3b8613e-23da-4500-a74c-618406a312eb",
+    "user_created_time_utc": "2026-04-03T14:18:53.077878+00:00",
+    "user_created_time_ist": "2026-04-03T19:48:53.077878+05:30",
+    "created_by": "admin",
+    "created_username": "admin-linuxbasicslab-2567@oracle.com",
+    "lab_name": "Linux Basics Lab",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LAB_STARTED",
+    "actions_performed_by_user": "Started lab Linux Basics Lab",
+    "details": {
+      "status": "STARTED",
+      "lab_slug": "linux-basics-lab",
+      "lab_name": "Linux Basics Lab",
+      "oci_temp_user_id": "b3aa04f600f0470fb78d923400daa82f",
+      "oci_username": "admin-linuxbasicslab-2567@oracle.com",
+      "oci_password": "ia8eTTnxt51ZMFqW@",
+      "console_url": "https://cloud.oracle.com/",
+      "expires_at": "2026-04-03T14:48:53.075783+00:00",
+      "ttl_minutes": 30,
+      "points_awarded": 0,
+      "validated": false,
+      "started_at": "2026-04-03T14:18:53.075846+00:00"
+    }
+  },
+  {
+    "id": "420a96f1-a7c0-4fef-830e-bb4e24acb26b",
+    "user_created_time_utc": "2026-04-03T14:13:21.716340+00:00",
+    "user_created_time_ist": "2026-04-03T19:43:21.716340+05:30",
+    "created_by": "admin",
+    "created_username": "admin",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION_LOGIN",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LOGIN_SUCCESS",
+    "actions_performed_by_user": "User login success",
+    "details": {}
+  }
+]
