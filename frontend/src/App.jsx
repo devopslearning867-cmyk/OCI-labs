@@ -6,7 +6,8 @@ import LabDetailsPage from "./features/labs/pages/LabDetailsPage";
 import TasksPage from "./features/tasks/pages/TasksPage";
 import ProfilePage from "./features/profile/pages/ProfilePage";
 import AuditsPage from "./features/audits/pages/AuditsPage";
-import Scenario003Page from "./features/scenarios/scenario003/Scenario003Page";
+import AdminConfigLoginPage from "./features/admin_config/pages/AdminConfigLoginPage";
+import AdminConfigPage from "./features/admin_config/pages/AdminConfigPage";
 import ProtectedRoute from "./components/common/ProtectedRoute";
 import "./styles/global.css";
 import "./styles/login.css";
@@ -72,10 +73,19 @@ export default function App() {
         />
 
         <Route
-          path="/scenarios/003"
+          path="/admin-config/login"
           element={
             <ProtectedRoute>
-              <Scenario003Page />
+              <AdminConfigLoginPage />
+            </ProtectedRoute>
+          }
+        />
+
+        <Route
+          path="/admin-config"
+          element={
+            <ProtectedRoute>
+              <AdminConfigPage />
             </ProtectedRoute>
           }
         />

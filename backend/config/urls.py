@@ -8,5 +8,5 @@ urlpatterns = [
     path("api/auth/refresh/", TokenRefreshView.as_view(), name="token_refresh"),
     path("api/labs/", include("apps.labs.urls")),
     path("api/audits/", include("apps.audits.urls")),
-    path("api/scenarios/003/", include("scenarios.scenario_003.urls")),
+    path("api/admin-config/", include("admin_config.urls")),
 ]

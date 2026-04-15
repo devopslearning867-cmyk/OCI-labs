@@ -1,5 +1,1318 @@
 [
   {
+    "id": "67fdbbe4-e072-4395-8c34-d876b0364d7d",
+    "user_created_time_utc": "2026-04-15T13:23:05.337297+00:00",
+    "user_created_time_ist": "2026-04-15T18:53:05.337297+05:30",
+    "created_by": "admin",
+    "created_username": "admin",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION_LOGIN",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LOGIN_SUCCESS",
+    "actions_performed_by_user": "User login success",
+    "details": {}
+  },
+  {
+    "id": "3e85ad99-3945-48e8-bc36-4bb6a85ab1fb",
+    "user_created_time_utc": "2026-04-15T13:20:11.539529+00:00",
+    "user_created_time_ist": "2026-04-15T18:50:11.539529+05:30",
+    "created_by": "admin",
+    "created_username": "admin",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION_LOGIN",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LOGIN_SUCCESS",
+    "actions_performed_by_user": "User login success",
+    "details": {}
+  },
+  {
+    "id": "2dac51d1-627a-4825-b3f8-0e9d134b8365",
+    "user_created_time_utc": "2026-04-15T13:18:59.000141+00:00",
+    "user_created_time_ist": "2026-04-15T18:48:59.000141+05:30",
+    "created_by": "venu",
+    "created_username": "venu",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION_LOGIN",
+    "application_access_logs": "FAILED",
+    "event_name": "LOGIN_FAILED",
+    "actions_performed_by_user": "User login failed",
+    "details": {}
+  },
+  {
+    "id": "31269685-37b1-40c0-92a3-f2eb1f25dd9f",
+    "user_created_time_utc": "2026-04-15T13:17:32.281028+00:00",
+    "user_created_time_ist": "2026-04-15T18:47:32.281028+05:30",
+    "created_by": "admin",
+    "created_username": "admin",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION_LOGIN",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LOGIN_SUCCESS",
+    "actions_performed_by_user": "User login success",
+    "details": {}
+  },
+  {
+    "id": "1b60d5a6-71a5-411c-9249-c846914d6fe1",
+    "user_created_time_utc": "2026-04-15T13:16:18.662125+00:00",
+    "user_created_time_ist": "2026-04-15T18:46:18.662125+05:30",
+    "created_by": "admin",
+    "created_username": "admin",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION_LOGIN",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LOGIN_SUCCESS",
+    "actions_performed_by_user": "User login success",
+    "details": {}
+  },
+  {
+    "id": "4dc07246-950c-411b-825d-3483554b3a36",
+    "user_created_time_utc": "2026-04-15T13:09:06.884454+00:00",
+    "user_created_time_ist": "2026-04-15T18:39:06.884454+05:30",
+    "created_by": "admin",
+    "created_username": "admin",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION_LOGIN",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LOGIN_SUCCESS",
+    "actions_performed_by_user": "User login success",
+    "details": {}
+  },
+  {
+    "id": "2b8bfee5-7403-4b0a-b171-ca6def8b5b56",
+    "user_created_time_utc": "2026-04-15T09:07:36.393931+00:00",
+    "user_created_time_ist": "2026-04-15T14:37:36.393931+05:30",
+    "created_by": "admin",
+    "created_username": "cf-rt-sa-lab153731",
+    "lab_name": "Create OCI User (serviceUser false, all capabilities false)",
+    "lab_end_time": "2026-04-15T09:07:36.393839+00:00",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LAB_TERMINATED",
+    "actions_performed_by_user": "Terminated lab Create OCI User (serviceUser false, all capabilities false)",
+    "details": {
+      "status": "STARTED",
+      "lab_slug": "service-user-lab",
+      "lab_name": "Create OCI User (serviceUser false, all capabilities false)",
+      "launch_mode": "OCI_RESTRICTED_USER_CREATE",
+      "created_user_id": "cdb48d3b383548308f98fff727725ef5",
+      "created_username": "cf-rt-sa-lab153731",
+      "oci_username": "cf-rt-sa-lab153731",
+      "oci_password": "Not applicable for this lab",
+      "console_url": "https://cloud.oracle.com/",
+      "expires_at": "2026-04-15T09:35:22.374191+00:00",
+      "ttl_minutes": 30,
+      "points_awarded": 0,
+      "validated": false,
+      "started_at": "2026-04-15T09:05:22.374237+00:00",
+      "task_target_username": "cf-rt-sa-lab153731",
+      "note": "The app already created the OCI user. Click Submit to validate serviceUser=false and all capability flags=false, or Terminate to delete it.",
+      "message": "OCI user created successfully with serviceUser=false.",
+      "resource_preview": {
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:capabilities:User": {
+          "canUseApiKeys": false,
+          "canUseAuthTokens": false,
+          "canUseSmtpCredentials": false,
+          "canUseDbCredentials": false,
+          "canUseConsolePassword": false,
+          "canUseOAuth2ClientCredentials": false,
+          "canUseCustomerSecretKeys": false
+        },
+        "meta": {
+          "created": "2026-04-15T09:05:22.127Z",
+          "version": "36dc42c637a34aedb8cbbcd9ee2b0852",
+          "lastModified": "2026-04-15T09:05:22.127Z",
+          "resourceType": "User",
+          "location": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Users/cdb48d3b383548308f98fff727725ef5"
+        },
+        "active": true,
+        "idcsCreatedBy": {
+          "display": "venutestSCIM",
+          "type": "App",
+          "value": "b2646840b4d0443ca3cdb546ba06456b",
+          "ocid": "ocid1.domainapp.oc1.iad.amaaaaaaxmrcczyaqpq5a4cjpsaf7ogvaq7alb25tkl6f55wtknnonp3hrwq",
+          "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Apps/b2646840b4d0443ca3cdb546ba06456b"
+        },
+        "displayName": "Cloud RuntimeRestrictedUser",
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:passwordState:User": {
+          "lastSuccessfulSetDate": "2026-04-15T09:05:22.126Z",
+          "expired": false,
+          "applicablePasswordPolicy": {
+            "value": "PasswordPolicy",
+            "display": "defaultPasswordPolicy",
+            "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/PasswordPolicies/PasswordPolicy"
+          },
+          "mustChange": true,
+          "cantChange": false,
+          "cantExpire": false
+        },
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:user:User": {
+          "preferredUiLandingPage": "MyApps",
+          "serviceUser": false,
+          "isFederatedUser": false,
+          "status": "verified",
+          "accountRecoveryRequired": true,
+          "applicableAuthenticationTargetApp": {
+            "display": "IDCSApp",
+            "type": "App",
+            "value": "IDCSAppId",
+            "targetRequestTimeout": 0
+          }
+        },
+        "idcsLastModifiedBy": {
+          "display": "venutestSCIM",
+          "ocid": "ocid1.domainapp.oc1.iad.amaaaaaaxmrcczyaqpq5a4cjpsaf7ogvaq7alb25tkl6f55wtknnonp3hrwq",
+          "type": "App",
+          "value": "b2646840b4d0443ca3cdb546ba06456b",
+          "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Apps/b2646840b4d0443ca3cdb546ba06456b"
+        },
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:userState:User": {
+          "loginAttempts": 0,
+          "locked": {
+            "on": false
+          }
+        },
+        "name": {
+          "givenName": "Cloud",
+          "familyName": "RuntimeRestrictedUser",
+          "formatted": "Cloud RuntimeRestrictedUser"
+        },
+        "userName": "cf-rt-sa-lab153731",
+        "id": "cdb48d3b383548308f98fff727725ef5",
+        "ocid": "ocid1.user.oc1..aaaaaaaaojnr6cjnsfp5nlvw3ab6fkschijwptlknduiyqo5w5ev7r6qi7sa",
+        "emails": [
+          {
+            "primary": false,
+            "value": "cf-rt-sa-lab153731@anz.com",
+            "type": "recovery",
+            "secondary": false,
+            "verified": false
+          },
+          {
+            "primary": true,
+            "value": "cf-rt-sa-lab153731@anz.com",
+            "type": "work",
+            "secondary": false,
+            "verified": false
+          }
+        ],
+        "schemas": [
+          "urn:ietf:params:scim:schemas:core:2.0:User",
+          "urn:ietf:params:scim:schemas:oracle:idcs:extension:passwordState:User",
+          "urn:ietf:params:scim:schemas:oracle:idcs:extension:userState:User",
+          "urn:ietf:params:scim:schemas:oracle:idcs:extension:capabilities:User",
+          "urn:ietf:params:scim:schemas:oracle:idcs:extension:user:User"
+        ],
+        "domainOcid": "ocid1.domain.oc1..aaaaaaaab65uvpdkjs4jedzi4hvymelrwf2f35pnu4jieosipn22jfq7swka",
+        "compartmentOcid": "ocid1.compartment.oc1..aaaaaaaamfqjfraumms22eyc4np6tl44muu72lpj3ibzudjzzbyejzylw7uq",
+        "tenancyOcid": "ocid1.tenancy.oc1..aaaaaaaapkl5dj75iocq3wmahpiqr5h7kkhsdbhchplf24mfj6sjg2kiijaa"
+      }
+    }
+  },
+  {
+    "id": "16dc1f77-f45f-4a0c-b7f1-d6db890d31b0",
+    "user_created_time_utc": "2026-04-15T09:05:22.377295+00:00",
+    "user_created_time_ist": "2026-04-15T14:35:22.377295+05:30",
+    "created_by": "admin",
+    "created_username": "cf-rt-sa-lab153731",
+    "lab_name": "Create OCI User (serviceUser false, all capabilities false)",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "RESTRICTED_USER_LAB_STARTED",
+    "actions_performed_by_user": "Created OCI user with serviceUser=false and capability flags false",
+    "details": {
+      "urn:ietf:params:scim:schemas:oracle:idcs:extension:capabilities:User": {
+        "canUseApiKeys": false,
+        "canUseAuthTokens": false,
+        "canUseSmtpCredentials": false,
+        "canUseDbCredentials": false,
+        "canUseConsolePassword": false,
+        "canUseOAuth2ClientCredentials": false,
+        "canUseCustomerSecretKeys": false
+      },
+      "meta": {
+        "created": "2026-04-15T09:05:22.127Z",
+        "version": "36dc42c637a34aedb8cbbcd9ee2b0852",
+        "lastModified": "2026-04-15T09:05:22.127Z",
+        "resourceType": "User",
+        "location": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Users/cdb48d3b383548308f98fff727725ef5"
+      },
+      "active": true,
+      "idcsCreatedBy": {
+        "display": "venutestSCIM",
+        "type": "App",
+        "value": "b2646840b4d0443ca3cdb546ba06456b",
+        "ocid": "ocid1.domainapp.oc1.iad.amaaaaaaxmrcczyaqpq5a4cjpsaf7ogvaq7alb25tkl6f55wtknnonp3hrwq",
+        "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Apps/b2646840b4d0443ca3cdb546ba06456b"
+      },
+      "displayName": "Cloud RuntimeRestrictedUser",
+      "urn:ietf:params:scim:schemas:oracle:idcs:extension:passwordState:User": {
+        "lastSuccessfulSetDate": "2026-04-15T09:05:22.126Z",
+        "expired": false,
+        "applicablePasswordPolicy": {
+          "value": "PasswordPolicy",
+          "display": "defaultPasswordPolicy",
+          "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/PasswordPolicies/PasswordPolicy"
+        },
+        "mustChange": true,
+        "cantChange": false,
+        "cantExpire": false
+      },
+      "urn:ietf:params:scim:schemas:oracle:idcs:extension:user:User": {
+        "preferredUiLandingPage": "MyApps",
+        "serviceUser": false,
+        "isFederatedUser": false,
+        "status": "verified",
+        "accountRecoveryRequired": true,
+        "applicableAuthenticationTargetApp": {
+          "display": "IDCSApp",
+          "type": "App",
+          "value": "IDCSAppId",
+          "targetRequestTimeout": 0
+        }
+      },
+      "idcsLastModifiedBy": {
+        "display": "venutestSCIM",
+        "ocid": "ocid1.domainapp.oc1.iad.amaaaaaaxmrcczyaqpq5a4cjpsaf7ogvaq7alb25tkl6f55wtknnonp3hrwq",
+        "type": "App",
+        "value": "b2646840b4d0443ca3cdb546ba06456b",
+        "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Apps/b2646840b4d0443ca3cdb546ba06456b"
+      },
+      "urn:ietf:params:scim:schemas:oracle:idcs:extension:userState:User": {
+        "loginAttempts": 0,
+        "locked": {
+          "on": false
+        }
+      },
+      "name": {
+        "givenName": "Cloud",
+        "familyName": "RuntimeRestrictedUser",
+        "formatted": "Cloud RuntimeRestrictedUser"
+      },
+      "userName": "cf-rt-sa-lab153731",
+      "id": "cdb48d3b383548308f98fff727725ef5",
+      "ocid": "ocid1.user.oc1..aaaaaaaaojnr6cjnsfp5nlvw3ab6fkschijwptlknduiyqo5w5ev7r6qi7sa",
+      "emails": [
+        {
+          "primary": false,
+          "value": "cf-rt-sa-lab153731@anz.com",
+          "type": "recovery",
+          "secondary": false,
+          "verified": false
+        },
+        {
+          "primary": true,
+          "value": "cf-rt-sa-lab153731@anz.com",
+          "type": "work",
+          "secondary": false,
+          "verified": false
+        }
+      ],
+      "schemas": [
+        "urn:ietf:params:scim:schemas:core:2.0:User",
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:passwordState:User",
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:userState:User",
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:capabilities:User",
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:user:User"
+      ],
+      "domainOcid": "ocid1.domain.oc1..aaaaaaaab65uvpdkjs4jedzi4hvymelrwf2f35pnu4jieosipn22jfq7swka",
+      "compartmentOcid": "ocid1.compartment.oc1..aaaaaaaamfqjfraumms22eyc4np6tl44muu72lpj3ibzudjzzbyejzylw7uq",
+      "tenancyOcid": "ocid1.tenancy.oc1..aaaaaaaapkl5dj75iocq3wmahpiqr5h7kkhsdbhchplf24mfj6sjg2kiijaa"
+    }
+  },
+  {
+    "id": "96a7144e-316e-4e33-9905-bbeee1dc38fe",
+    "user_created_time_utc": "2026-04-15T09:05:03.739932+00:00",
+    "user_created_time_ist": "2026-04-15T14:35:03.739932+05:30",
+    "created_by": "admin",
+    "created_username": "admin",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION_LOGIN",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LOGIN_SUCCESS",
+    "actions_performed_by_user": "User login success",
+    "details": {}
+  },
+  {
+    "id": "fbfb7cec-9d16-4b16-bc91-ff6f2c6e59b2",
+    "user_created_time_utc": "2026-04-15T08:59:43.492899+00:00",
+    "user_created_time_ist": "2026-04-15T14:29:43.492899+05:30",
+    "created_by": "admin",
+    "created_username": "cf-rt-sa-lab824636",
+    "lab_name": "Create OCI Service User (All Capabilities Disabled)",
+    "lab_end_time": "2026-04-15T08:59:43.492826+00:00",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LAB_TERMINATED",
+    "actions_performed_by_user": "Terminated lab Create OCI Service User (All Capabilities Disabled)",
+    "details": {
+      "status": "STARTED",
+      "lab_slug": "service-user-lab",
+      "lab_name": "Create OCI Service User (All Capabilities Disabled)",
+      "launch_mode": "OCI_SERVICE_USER_CREATE",
+      "created_user_id": "11f51b59f3134a5a9efe39584c6e8c6f",
+      "created_username": "cf-rt-sa-lab824636",
+      "oci_username": "cf-rt-sa-lab824636",
+      "oci_password": "Not applicable for this lab",
+      "console_url": "https://cloud.oracle.com/",
+      "expires_at": "2026-04-15T09:26:23.785863+00:00",
+      "ttl_minutes": 30,
+      "points_awarded": 0,
+      "validated": false,
+      "started_at": "2026-04-15T08:56:23.785876+00:00",
+      "task_target_username": "cf-rt-sa-lab824636",
+      "note": "The app already created the OCI service user. Click Submit to validate serviceUser and all capability flags, or Terminate to delete it.",
+      "message": "Service user created successfully in OCI.",
+      "resource_preview": {
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:capabilities:User": {
+          "canUseApiKeys": false,
+          "canUseAuthTokens": false,
+          "canUseSmtpCredentials": false,
+          "canUseDbCredentials": false,
+          "canUseConsolePassword": false,
+          "canUseOAuth2ClientCredentials": false,
+          "canUseCustomerSecretKeys": false
+        },
+        "meta": {
+          "created": "2026-04-15T08:56:23.043Z",
+          "version": "75232109f1d547d7a8b7942dd3b191f8",
+          "lastModified": "2026-04-15T08:56:23.043Z",
+          "resourceType": "User",
+          "location": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Users/11f51b59f3134a5a9efe39584c6e8c6f"
+        },
+        "active": true,
+        "idcsCreatedBy": {
+          "display": "venutestSCIM",
+          "type": "App",
+          "value": "b2646840b4d0443ca3cdb546ba06456b",
+          "ocid": "ocid1.domainapp.oc1.iad.amaaaaaaxmrcczyaqpq5a4cjpsaf7ogvaq7alb25tkl6f55wtknnonp3hrwq",
+          "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Apps/b2646840b4d0443ca3cdb546ba06456b"
+        },
+        "displayName": "Cloud RuntimeServiceAccount",
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:passwordState:User": {
+          "lastSuccessfulSetDate": "2026-04-15T08:56:23.042Z",
+          "expired": false,
+          "applicablePasswordPolicy": {
+            "value": "PasswordPolicy",
+            "display": "defaultPasswordPolicy",
+            "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/PasswordPolicies/PasswordPolicy"
+          },
+          "mustChange": true,
+          "cantChange": false,
+          "cantExpire": false
+        },
+        "idcsLastModifiedBy": {
+          "display": "venutestSCIM",
+          "ocid": "ocid1.domainapp.oc1.iad.amaaaaaaxmrcczyaqpq5a4cjpsaf7ogvaq7alb25tkl6f55wtknnonp3hrwq",
+          "type": "App",
+          "value": "b2646840b4d0443ca3cdb546ba06456b",
+          "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Apps/b2646840b4d0443ca3cdb546ba06456b"
+        },
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:userState:User": {
+          "loginAttempts": 0,
+          "locked": {
+            "on": false
+          }
+        },
+        "name": {
+          "givenName": "Cloud",
+          "familyName": "RuntimeServiceAccount",
+          "formatted": "Cloud RuntimeServiceAccount"
+        },
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:user:User": {
+          "serviceUser": true,
+          "isFederatedUser": false,
+          "status": "verified",
+          "accountRecoveryRequired": true,
+          "applicableAuthenticationTargetApp": {
+            "display": "IDCSApp",
+            "type": "App",
+            "value": "IDCSAppId",
+            "targetRequestTimeout": 0
+          },
+          "preferredUiLandingPage": "MyApps"
+        },
+        "userName": "cf-rt-sa-lab824636",
+        "id": "11f51b59f3134a5a9efe39584c6e8c6f",
+        "ocid": "ocid1.user.oc1..aaaaaaaaldpl3liepbg6lrpcgf3qxii5aonly6p3lol2qewmxtpppvnixqva",
+        "emails": [
+          {
+            "primary": false,
+            "value": "cf-rt-sa-lab824636@anz.com",
+            "type": "recovery",
+            "secondary": false,
+            "verified": false
+          },
+          {
+            "primary": true,
+            "value": "cf-rt-sa-lab824636@anz.com",
+            "type": "work",
+            "secondary": false,
+            "verified": false
+          }
+        ],
+        "schemas": [
+          "urn:ietf:params:scim:schemas:core:2.0:User",
+          "urn:ietf:params:scim:schemas:oracle:idcs:extension:passwordState:User",
+          "urn:ietf:params:scim:schemas:oracle:idcs:extension:userState:User",
+          "urn:ietf:params:scim:schemas:oracle:idcs:extension:capabilities:User",
+          "urn:ietf:params:scim:schemas:oracle:idcs:extension:user:User"
+        ],
+        "domainOcid": "ocid1.domain.oc1..aaaaaaaab65uvpdkjs4jedzi4hvymelrwf2f35pnu4jieosipn22jfq7swka",
+        "compartmentOcid": "ocid1.compartment.oc1..aaaaaaaamfqjfraumms22eyc4np6tl44muu72lpj3ibzudjzzbyejzylw7uq",
+        "tenancyOcid": "ocid1.tenancy.oc1..aaaaaaaapkl5dj75iocq3wmahpiqr5h7kkhsdbhchplf24mfj6sjg2kiijaa"
+      }
+    }
+  },
+  {
+    "id": "22baf318-2d6c-41a4-8a5a-2731b7c8e481",
+    "user_created_time_utc": "2026-04-15T08:56:23.787460+00:00",
+    "user_created_time_ist": "2026-04-15T14:26:23.787460+05:30",
+    "created_by": "admin",
+    "created_username": "cf-rt-sa-lab824636",
+    "lab_name": "Create OCI Service User (All Capabilities Disabled)",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "SERVICE_USER_LAB_STARTED",
+    "actions_performed_by_user": "Created OCI service user from lab",
+    "details": {
+      "urn:ietf:params:scim:schemas:oracle:idcs:extension:capabilities:User": {
+        "canUseApiKeys": false,
+        "canUseAuthTokens": false,
+        "canUseSmtpCredentials": false,
+        "canUseDbCredentials": false,
+        "canUseConsolePassword": false,
+        "canUseOAuth2ClientCredentials": false,
+        "canUseCustomerSecretKeys": false
+      },
+      "meta": {
+        "created": "2026-04-15T08:56:23.043Z",
+        "version": "75232109f1d547d7a8b7942dd3b191f8",
+        "lastModified": "2026-04-15T08:56:23.043Z",
+        "resourceType": "User",
+        "location": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Users/11f51b59f3134a5a9efe39584c6e8c6f"
+      },
+      "active": true,
+      "idcsCreatedBy": {
+        "display": "venutestSCIM",
+        "type": "App",
+        "value": "b2646840b4d0443ca3cdb546ba06456b",
+        "ocid": "ocid1.domainapp.oc1.iad.amaaaaaaxmrcczyaqpq5a4cjpsaf7ogvaq7alb25tkl6f55wtknnonp3hrwq",
+        "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Apps/b2646840b4d0443ca3cdb546ba06456b"
+      },
+      "displayName": "Cloud RuntimeServiceAccount",
+      "urn:ietf:params:scim:schemas:oracle:idcs:extension:passwordState:User": {
+        "lastSuccessfulSetDate": "2026-04-15T08:56:23.042Z",
+        "expired": false,
+        "applicablePasswordPolicy": {
+          "value": "PasswordPolicy",
+          "display": "defaultPasswordPolicy",
+          "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/PasswordPolicies/PasswordPolicy"
+        },
+        "mustChange": true,
+        "cantChange": false,
+        "cantExpire": false
+      },
+      "idcsLastModifiedBy": {
+        "display": "venutestSCIM",
+        "ocid": "ocid1.domainapp.oc1.iad.amaaaaaaxmrcczyaqpq5a4cjpsaf7ogvaq7alb25tkl6f55wtknnonp3hrwq",
+        "type": "App",
+        "value": "b2646840b4d0443ca3cdb546ba06456b",
+        "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Apps/b2646840b4d0443ca3cdb546ba06456b"
+      },
+      "urn:ietf:params:scim:schemas:oracle:idcs:extension:userState:User": {
+        "loginAttempts": 0,
+        "locked": {
+          "on": false
+        }
+      },
+      "name": {
+        "givenName": "Cloud",
+        "familyName": "RuntimeServiceAccount",
+        "formatted": "Cloud RuntimeServiceAccount"
+      },
+      "urn:ietf:params:scim:schemas:oracle:idcs:extension:user:User": {
+        "serviceUser": true,
+        "isFederatedUser": false,
+        "status": "verified",
+        "accountRecoveryRequired": true,
+        "applicableAuthenticationTargetApp": {
+          "display": "IDCSApp",
+          "type": "App",
+          "value": "IDCSAppId",
+          "targetRequestTimeout": 0
+        },
+        "preferredUiLandingPage": "MyApps"
+      },
+      "userName": "cf-rt-sa-lab824636",
+      "id": "11f51b59f3134a5a9efe39584c6e8c6f",
+      "ocid": "ocid1.user.oc1..aaaaaaaaldpl3liepbg6lrpcgf3qxii5aonly6p3lol2qewmxtpppvnixqva",
+      "emails": [
+        {
+          "primary": false,
+          "value": "cf-rt-sa-lab824636@anz.com",
+          "type": "recovery",
+          "secondary": false,
+          "verified": false
+        },
+        {
+          "primary": true,
+          "value": "cf-rt-sa-lab824636@anz.com",
+          "type": "work",
+          "secondary": false,
+          "verified": false
+        }
+      ],
+      "schemas": [
+        "urn:ietf:params:scim:schemas:core:2.0:User",
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:passwordState:User",
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:userState:User",
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:capabilities:User",
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:user:User"
+      ],
+      "domainOcid": "ocid1.domain.oc1..aaaaaaaab65uvpdkjs4jedzi4hvymelrwf2f35pnu4jieosipn22jfq7swka",
+      "compartmentOcid": "ocid1.compartment.oc1..aaaaaaaamfqjfraumms22eyc4np6tl44muu72lpj3ibzudjzzbyejzylw7uq",
+      "tenancyOcid": "ocid1.tenancy.oc1..aaaaaaaapkl5dj75iocq3wmahpiqr5h7kkhsdbhchplf24mfj6sjg2kiijaa"
+    }
+  },
+  {
+    "id": "aedc1e49-e69f-4ef7-8e44-f84de432dc1a",
+    "user_created_time_utc": "2026-04-15T08:56:11.745239+00:00",
+    "user_created_time_ist": "2026-04-15T14:26:11.745239+05:30",
+    "created_by": "admin",
+    "created_username": "admin",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION_LOGIN",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LOGIN_SUCCESS",
+    "actions_performed_by_user": "User login success",
+    "details": {}
+  },
+  {
+    "id": "67be177c-7b6b-46e2-9297-967e3dbd6690",
+    "user_created_time_utc": "2026-04-15T08:50:08.604221+00:00",
+    "user_created_time_ist": "2026-04-15T14:20:08.604221+05:30",
+    "created_by": "admin",
+    "created_username": "cf-rt-sa-lab475543",
+    "lab_name": "Create OCI Service User (All Capabilities Disabled)",
+    "lab_end_time": "2026-04-15T08:50:08.604165+00:00",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LAB_TERMINATED",
+    "actions_performed_by_user": "Terminated lab Create OCI Service User (All Capabilities Disabled)",
+    "details": {
+      "status": "STARTED",
+      "lab_slug": "service-user-lab",
+      "lab_name": "Create OCI Service User (All Capabilities Disabled)",
+      "launch_mode": "OCI_SERVICE_USER_CREATE",
+      "created_user_id": "99fafb524d0842c297f733bde70f2575",
+      "created_username": "cf-rt-sa-lab475543",
+      "oci_username": "cf-rt-sa-lab475543",
+      "oci_password": "Not applicable for this lab",
+      "console_url": "https://cloud.oracle.com/",
+      "expires_at": "2026-04-15T09:10:21.832364+00:00",
+      "ttl_minutes": 30,
+      "points_awarded": 0,
+      "validated": false,
+      "started_at": "2026-04-15T08:40:21.832376+00:00",
+      "task_target_username": "cf-rt-sa-lab475543",
+      "note": "The app already created the OCI service user. Click Submit to validate serviceUser and all capability flags, or Terminate to delete it.",
+      "message": "Service user created successfully in OCI.",
+      "resource_preview": {
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:capabilities:User": {
+          "canUseApiKeys": false,
+          "canUseAuthTokens": false,
+          "canUseSmtpCredentials": false,
+          "canUseDbCredentials": false,
+          "canUseConsolePassword": false,
+          "canUseOAuth2ClientCredentials": false,
+          "canUseCustomerSecretKeys": false
+        },
+        "meta": {
+          "created": "2026-04-15T08:40:21.519Z",
+          "version": "be0c4147fb884fe3b283d517caa7761b",
+          "lastModified": "2026-04-15T08:40:21.519Z",
+          "resourceType": "User",
+          "location": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Users/99fafb524d0842c297f733bde70f2575"
+        },
+        "active": true,
+        "idcsCreatedBy": {
+          "display": "venutestSCIM",
+          "type": "App",
+          "value": "b2646840b4d0443ca3cdb546ba06456b",
+          "ocid": "ocid1.domainapp.oc1.iad.amaaaaaaxmrcczyaqpq5a4cjpsaf7ogvaq7alb25tkl6f55wtknnonp3hrwq",
+          "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Apps/b2646840b4d0443ca3cdb546ba06456b"
+        },
+        "displayName": "Cloud RuntimeServiceAccount",
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:passwordState:User": {
+          "lastSuccessfulSetDate": "2026-04-15T08:40:21.518Z",
+          "expired": false,
+          "applicablePasswordPolicy": {
+            "value": "PasswordPolicy",
+            "display": "defaultPasswordPolicy",
+            "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/PasswordPolicies/PasswordPolicy"
+          },
+          "mustChange": true,
+          "cantChange": false,
+          "cantExpire": false
+        },
+        "idcsLastModifiedBy": {
+          "display": "venutestSCIM",
+          "ocid": "ocid1.domainapp.oc1.iad.amaaaaaaxmrcczyaqpq5a4cjpsaf7ogvaq7alb25tkl6f55wtknnonp3hrwq",
+          "type": "App",
+          "value": "b2646840b4d0443ca3cdb546ba06456b",
+          "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Apps/b2646840b4d0443ca3cdb546ba06456b"
+        },
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:userState:User": {
+          "loginAttempts": 0,
+          "locked": {
+            "on": false
+          }
+        },
+        "name": {
+          "givenName": "Cloud",
+          "familyName": "RuntimeServiceAccount",
+          "formatted": "Cloud RuntimeServiceAccount"
+        },
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:user:User": {
+          "serviceUser": true,
+          "isFederatedUser": false,
+          "status": "verified",
+          "accountRecoveryRequired": true,
+          "applicableAuthenticationTargetApp": {
+            "display": "IDCSApp",
+            "type": "App",
+            "value": "IDCSAppId",
+            "targetRequestTimeout": 0
+          },
+          "preferredUiLandingPage": "MyApps"
+        },
+        "userName": "cf-rt-sa-lab475543",
+        "id": "99fafb524d0842c297f733bde70f2575",
+        "ocid": "ocid1.user.oc1..aaaaaaaa23oxb5faasivdhkntuqaeu7uvybpjakilpzwee2c2crlup3hthra",
+        "emails": [
+          {
+            "primary": false,
+            "value": "cf-rt-sa-lab475543@anz.com",
+            "type": "recovery",
+            "secondary": false,
+            "verified": false
+          },
+          {
+            "primary": true,
+            "value": "cf-rt-sa-lab475543@anz.com",
+            "type": "work",
+            "secondary": false,
+            "verified": false
+          }
+        ],
+        "schemas": [
+          "urn:ietf:params:scim:schemas:core:2.0:User",
+          "urn:ietf:params:scim:schemas:oracle:idcs:extension:passwordState:User",
+          "urn:ietf:params:scim:schemas:oracle:idcs:extension:userState:User",
+          "urn:ietf:params:scim:schemas:oracle:idcs:extension:capabilities:User",
+          "urn:ietf:params:scim:schemas:oracle:idcs:extension:user:User"
+        ],
+        "domainOcid": "ocid1.domain.oc1..aaaaaaaab65uvpdkjs4jedzi4hvymelrwf2f35pnu4jieosipn22jfq7swka",
+        "compartmentOcid": "ocid1.compartment.oc1..aaaaaaaamfqjfraumms22eyc4np6tl44muu72lpj3ibzudjzzbyejzylw7uq",
+        "tenancyOcid": "ocid1.tenancy.oc1..aaaaaaaapkl5dj75iocq3wmahpiqr5h7kkhsdbhchplf24mfj6sjg2kiijaa"
+      }
+    }
+  },
+  {
+    "id": "f9145edc-1b2d-4099-a0ec-17610d70c52f",
+    "user_created_time_utc": "2026-04-15T08:40:21.835371+00:00",
+    "user_created_time_ist": "2026-04-15T14:10:21.835371+05:30",
+    "created_by": "admin",
+    "created_username": "cf-rt-sa-lab475543",
+    "lab_name": "Create OCI Service User (All Capabilities Disabled)",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "SERVICE_USER_LAB_STARTED",
+    "actions_performed_by_user": "Created OCI service user from lab",
+    "details": {
+      "urn:ietf:params:scim:schemas:oracle:idcs:extension:capabilities:User": {
+        "canUseApiKeys": false,
+        "canUseAuthTokens": false,
+        "canUseSmtpCredentials": false,
+        "canUseDbCredentials": false,
+        "canUseConsolePassword": false,
+        "canUseOAuth2ClientCredentials": false,
+        "canUseCustomerSecretKeys": false
+      },
+      "meta": {
+        "created": "2026-04-15T08:40:21.519Z",
+        "version": "be0c4147fb884fe3b283d517caa7761b",
+        "lastModified": "2026-04-15T08:40:21.519Z",
+        "resourceType": "User",
+        "location": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Users/99fafb524d0842c297f733bde70f2575"
+      },
+      "active": true,
+      "idcsCreatedBy": {
+        "display": "venutestSCIM",
+        "type": "App",
+        "value": "b2646840b4d0443ca3cdb546ba06456b",
+        "ocid": "ocid1.domainapp.oc1.iad.amaaaaaaxmrcczyaqpq5a4cjpsaf7ogvaq7alb25tkl6f55wtknnonp3hrwq",
+        "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Apps/b2646840b4d0443ca3cdb546ba06456b"
+      },
+      "displayName": "Cloud RuntimeServiceAccount",
+      "urn:ietf:params:scim:schemas:oracle:idcs:extension:passwordState:User": {
+        "lastSuccessfulSetDate": "2026-04-15T08:40:21.518Z",
+        "expired": false,
+        "applicablePasswordPolicy": {
+          "value": "PasswordPolicy",
+          "display": "defaultPasswordPolicy",
+          "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/PasswordPolicies/PasswordPolicy"
+        },
+        "mustChange": true,
+        "cantChange": false,
+        "cantExpire": false
+      },
+      "idcsLastModifiedBy": {
+        "display": "venutestSCIM",
+        "ocid": "ocid1.domainapp.oc1.iad.amaaaaaaxmrcczyaqpq5a4cjpsaf7ogvaq7alb25tkl6f55wtknnonp3hrwq",
+        "type": "App",
+        "value": "b2646840b4d0443ca3cdb546ba06456b",
+        "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Apps/b2646840b4d0443ca3cdb546ba06456b"
+      },
+      "urn:ietf:params:scim:schemas:oracle:idcs:extension:userState:User": {
+        "loginAttempts": 0,
+        "locked": {
+          "on": false
+        }
+      },
+      "name": {
+        "givenName": "Cloud",
+        "familyName": "RuntimeServiceAccount",
+        "formatted": "Cloud RuntimeServiceAccount"
+      },
+      "urn:ietf:params:scim:schemas:oracle:idcs:extension:user:User": {
+        "serviceUser": true,
+        "isFederatedUser": false,
+        "status": "verified",
+        "accountRecoveryRequired": true,
+        "applicableAuthenticationTargetApp": {
+          "display": "IDCSApp",
+          "type": "App",
+          "value": "IDCSAppId",
+          "targetRequestTimeout": 0
+        },
+        "preferredUiLandingPage": "MyApps"
+      },
+      "userName": "cf-rt-sa-lab475543",
+      "id": "99fafb524d0842c297f733bde70f2575",
+      "ocid": "ocid1.user.oc1..aaaaaaaa23oxb5faasivdhkntuqaeu7uvybpjakilpzwee2c2crlup3hthra",
+      "emails": [
+        {
+          "primary": false,
+          "value": "cf-rt-sa-lab475543@anz.com",
+          "type": "recovery",
+          "secondary": false,
+          "verified": false
+        },
+        {
+          "primary": true,
+          "value": "cf-rt-sa-lab475543@anz.com",
+          "type": "work",
+          "secondary": false,
+          "verified": false
+        }
+      ],
+      "schemas": [
+        "urn:ietf:params:scim:schemas:core:2.0:User",
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:passwordState:User",
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:userState:User",
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:capabilities:User",
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:user:User"
+      ],
+      "domainOcid": "ocid1.domain.oc1..aaaaaaaab65uvpdkjs4jedzi4hvymelrwf2f35pnu4jieosipn22jfq7swka",
+      "compartmentOcid": "ocid1.compartment.oc1..aaaaaaaamfqjfraumms22eyc4np6tl44muu72lpj3ibzudjzzbyejzylw7uq",
+      "tenancyOcid": "ocid1.tenancy.oc1..aaaaaaaapkl5dj75iocq3wmahpiqr5h7kkhsdbhchplf24mfj6sjg2kiijaa"
+    }
+  },
+  {
+    "id": "a9aebbbc-44dc-4dad-bbb5-8184aa9988aa",
+    "user_created_time_utc": "2026-04-15T08:19:24.431684+00:00",
+    "user_created_time_ist": "2026-04-15T13:49:24.431684+05:30",
+    "created_by": "admin",
+    "created_username": "admin",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION_LOGIN",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LOGIN_SUCCESS",
+    "actions_performed_by_user": "User login success",
+    "details": {}
+  },
+  {
+    "id": "a991e614-8204-4a1a-bfc1-8acbd5590186",
+    "user_created_time_utc": "2026-04-15T08:01:58.227777+00:00",
+    "user_created_time_ist": "2026-04-15T13:31:58.227777+05:30",
+    "created_by": "admin",
+    "created_username": "admin-linuxbasicslab-4561@oracle.com",
+    "lab_name": "Linux Basics Lab",
+    "lab_end_time": "2026-04-15T08:01:58.227755+00:00",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LAB_TERMINATED",
+    "actions_performed_by_user": "Terminated lab Linux Basics Lab",
+    "details": {
+      "status": "STARTED",
+      "lab_slug": "linux-basics-lab",
+      "lab_name": "Linux Basics Lab",
+      "oci_temp_user_id": "a3a75ad71bce441eb9a249a2c228921c",
+      "oci_username": "admin-linuxbasicslab-4561@oracle.com",
+      "oci_password": "PM8YkVL_jq_oVaDJ",
+      "console_url": "https://cloud.oracle.com/",
+      "expires_at": "2026-04-15T08:29:05.203781+00:00",
+      "ttl_minutes": 30,
+      "points_awarded": 0,
+      "validated": false,
+      "started_at": "2026-04-15T07:59:05.203846+00:00"
+    }
+  },
+  {
+    "id": "f3a88d95-3c75-487a-8a45-a240e02420c4",
+    "user_created_time_utc": "2026-04-15T07:59:05.206691+00:00",
+    "user_created_time_ist": "2026-04-15T13:29:05.206691+05:30",
+    "created_by": "admin",
+    "created_username": "admin-linuxbasicslab-4561@oracle.com",
+    "lab_name": "Linux Basics Lab",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LAB_STARTED",
+    "actions_performed_by_user": "Started lab Linux Basics Lab",
+    "details": {
+      "status": "STARTED",
+      "lab_slug": "linux-basics-lab",
+      "lab_name": "Linux Basics Lab",
+      "oci_temp_user_id": "a3a75ad71bce441eb9a249a2c228921c",
+      "oci_username": "admin-linuxbasicslab-4561@oracle.com",
+      "oci_password": "PM8YkVL_jq_oVaDJ",
+      "console_url": "https://cloud.oracle.com/",
+      "expires_at": "2026-04-15T08:29:05.203781+00:00",
+      "ttl_minutes": 30,
+      "points_awarded": 0,
+      "validated": false,
+      "started_at": "2026-04-15T07:59:05.203846+00:00"
+    }
+  },
+  {
+    "id": "0ffcb665-95d0-4178-b928-be6d3e80b8d3",
+    "user_created_time_utc": "2026-04-15T07:58:48.965843+00:00",
+    "user_created_time_ist": "2026-04-15T13:28:48.965843+05:30",
+    "created_by": "admin",
+    "created_username": "admin",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION_LOGIN",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LOGIN_SUCCESS",
+    "actions_performed_by_user": "User login success",
+    "details": {}
+  },
+  {
+    "id": "9f077521-34e3-4f25-ab36-fd2a8c1cc143",
+    "user_created_time_utc": "2026-04-14T14:25:43.776010+00:00",
+    "user_created_time_ist": "2026-04-14T19:55:43.776010+05:30",
+    "created_by": "admin",
+    "created_username": "admin",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION_LOGIN",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LOGIN_SUCCESS",
+    "actions_performed_by_user": "User login success",
+    "details": {}
+  },
+  {
+    "id": "b74cef3d-d7a3-42a1-9fee-9864925c9758",
+    "user_created_time_utc": "2026-04-07T06:47:43.594065+00:00",
+    "user_created_time_ist": "2026-04-07T12:17:43.594065+05:30",
+    "created_by": "admin",
+    "created_username": "admin-linuxbasicslab-6554@oracle.com",
+    "lab_name": "Linux Basics Lab",
+    "lab_end_time": "2026-04-07T06:47:43.594030+00:00",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LAB_TERMINATED",
+    "actions_performed_by_user": "Terminated lab Linux Basics Lab",
+    "details": {
+      "status": "STARTED",
+      "lab_slug": "linux-basics-lab",
+      "lab_name": "Linux Basics Lab",
+      "oci_temp_user_id": "4e2f890978504808b26e27c633bdec33",
+      "oci_username": "admin-linuxbasicslab-6554@oracle.com",
+      "oci_password": "GxaMnlyLsLtE@yjX1",
+      "console_url": "https://cloud.oracle.com/",
+      "expires_at": "2026-04-07T07:09:35.309468+00:00",
+      "ttl_minutes": 30,
+      "points_awarded": 10,
+      "validated": true,
+      "started_at": "2026-04-07T06:39:35.309543+00:00"
+    }
+  },
+  {
+    "id": "4cbc23e8-6398-4f16-9ea8-37ea808fdee2",
+    "user_created_time_utc": "2026-04-07T06:47:31.588177+00:00",
+    "user_created_time_ist": "2026-04-07T12:17:31.588177+05:30",
+    "created_by": "admin",
+    "created_username": "reallabtestuser",
+    "lab_name": "Linux Basics Lab",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LAB_SUBMIT_SUCCESS",
+    "actions_performed_by_user": "Validated task in Linux Basics Lab",
+    "details": {
+      "session": {
+        "status": "STARTED",
+        "lab_slug": "linux-basics-lab",
+        "lab_name": "Linux Basics Lab",
+        "oci_temp_user_id": "4e2f890978504808b26e27c633bdec33",
+        "oci_username": "admin-linuxbasicslab-6554@oracle.com",
+        "oci_password": "GxaMnlyLsLtE@yjX1",
+        "console_url": "https://cloud.oracle.com/",
+        "expires_at": "2026-04-07T07:09:35.309468+00:00",
+        "ttl_minutes": 30,
+        "points_awarded": 10,
+        "validated": true,
+        "started_at": "2026-04-07T06:39:35.309543+00:00"
+      },
+      "verified_user": {
+        "idcsCreatedBy": {
+          "type": "User",
+          "display": "Lab User",
+          "value": "4e2f890978504808b26e27c633bdec33",
+          "ocid": "ocid1.user.oc1..aaaaaaaaqm3kfpxhgpdr67gabos4pjshnq76tgfopw5hud7wvt24i72bcn2q",
+          "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Users/4e2f890978504808b26e27c633bdec33"
+        },
+        "id": "f62582ee2a8d454c965fcbd1e9855905",
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:user:User": {
+          "isFederatedUser": false,
+          "preferredUiLandingPage": "MyApps"
+        },
+        "meta": {
+          "created": "2026-04-07T06:47:20.867Z",
+          "lastModified": "2026-04-07T06:47:20.867Z",
+          "version": "07da015374114822bf925870805f88ac",
+          "resourceType": "User",
+          "location": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Users/f62582ee2a8d454c965fcbd1e9855905"
+        },
+        "active": true,
+        "displayName": "lab",
+        "idcsLastModifiedBy": {
+          "value": "4e2f890978504808b26e27c633bdec33",
+          "display": "Lab User",
+          "ocid": "ocid1.user.oc1..aaaaaaaaqm3kfpxhgpdr67gabos4pjshnq76tgfopw5hud7wvt24i72bcn2q",
+          "type": "User",
+          "$ref": "https://idcs-01088cd1f5724bd688b938b055a0c36e.identity.oraclecloud.com:443/admin/v1/Users/4e2f890978504808b26e27c633bdec33"
+        },
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:userState:User": {
+          "locked": {
+            "on": false
+          }
+        },
+        "name": {
+          "familyName": "lab",
+          "formatted": "lab"
+        },
+        "ocid": "ocid1.user.oc1..aaaaaaaafg7jis5rzkgn6udp3evrdvcbsinpswdishvsa5lmf7c7lmqxwgra",
+        "userName": "reallabtestuser",
+        "emails": [
+          {
+            "primary": false,
+            "value": "admin-linuxbasicslab-6554@oracle.com",
+            "type": "recovery",
+            "secondary": false,
+            "verified": false
+          },
+          {
+            "primary": true,
+            "value": "admin-linuxbasicslab-6554@oracle.com",
+            "type": "work",
+            "secondary": false,
+            "verified": false
+          }
+        ],
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:OCITags": {
+          "definedTags": [
+            {
+              "key": "CreatedBy",
+              "namespace": "Oracle-Tags",
+              "value": "idcs-support/admin-linuxbasicslab-6554@oracle.com"
+            },
+            {
+              "key": "CreatedOn",
+              "namespace": "Oracle-Tags",
+              "value": "2026-04-07T06:47:20.854Z"
+            }
+          ]
+        },
+        "schemas": [
+          "urn:ietf:params:scim:schemas:core:2.0:User",
+          "urn:ietf:params:scim:schemas:oracle:idcs:extension:userState:User",
+          "urn:ietf:params:scim:schemas:oracle:idcs:extension:OCITags",
+          "urn:ietf:params:scim:schemas:oracle:idcs:extension:user:User"
+        ],
+        "domainOcid": "ocid1.domain.oc1..aaaaaaaab65uvpdkjs4jedzi4hvymelrwf2f35pnu4jieosipn22jfq7swka",
+        "compartmentOcid": "ocid1.compartment.oc1..aaaaaaaamfqjfraumms22eyc4np6tl44muu72lpj3ibzudjzzbyejzylw7uq",
+        "tenancyOcid": "ocid1.tenancy.oc1..aaaaaaaapkl5dj75iocq3wmahpiqr5h7kkhsdbhchplf24mfj6sjg2kiijaa",
+        "urn:ietf:params:scim:schemas:oracle:idcs:extension:capabilities:User": {
+          "canUseApiKeys": true,
+          "canUseAuthTokens": true,
+          "canUseConsolePassword": true,
+          "canUseCustomerSecretKeys": true,
+          "canUseOAuth2ClientCredentials": true,
+          "canUseSmtpCredentials": true,
+          "canUseDbCredentials": true
+        }
+      }
+    }
+  },
+  {
+    "id": "267dd40b-b137-47d9-a699-36af00d03231",
+    "user_created_time_utc": "2026-04-07T06:39:35.311686+00:00",
+    "user_created_time_ist": "2026-04-07T12:09:35.311686+05:30",
+    "created_by": "admin",
+    "created_username": "admin-linuxbasicslab-6554@oracle.com",
+    "lab_name": "Linux Basics Lab",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LAB_STARTED",
+    "actions_performed_by_user": "Started lab Linux Basics Lab",
+    "details": {
+      "status": "STARTED",
+      "lab_slug": "linux-basics-lab",
+      "lab_name": "Linux Basics Lab",
+      "oci_temp_user_id": "4e2f890978504808b26e27c633bdec33",
+      "oci_username": "admin-linuxbasicslab-6554@oracle.com",
+      "oci_password": "GxaMnlyLsLtE@yjX1",
+      "console_url": "https://cloud.oracle.com/",
+      "expires_at": "2026-04-07T07:09:35.309468+00:00",
+      "ttl_minutes": 30,
+      "points_awarded": 0,
+      "validated": false,
+      "started_at": "2026-04-07T06:39:35.309543+00:00"
+    }
+  },
+  {
+    "id": "812db49e-9913-4f86-8676-8e60b17e4a41",
+    "user_created_time_utc": "2026-04-07T06:38:37.198248+00:00",
+    "user_created_time_ist": "2026-04-07T12:08:37.198248+05:30",
+    "created_by": "admin",
+    "created_username": "admin",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION_LOGIN",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LOGIN_SUCCESS",
+    "actions_performed_by_user": "User login success",
+    "details": {}
+  },
+  {
+    "id": "4936a560-65fd-414d-9221-f3e13768b9d4",
+    "user_created_time_utc": "2026-04-07T03:44:15.872922+00:00",
+    "user_created_time_ist": "2026-04-07T09:14:15.872922+05:30",
+    "created_by": "admin",
+    "created_username": "admin",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION_LOGIN",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LOGIN_SUCCESS",
+    "actions_performed_by_user": "User login success",
+    "details": {}
+  },
+  {
+    "id": "66d04922-655b-4bc4-9d06-41ca8b4a3c50",
+    "user_created_time_utc": "2026-04-05T16:58:43.622105+00:00",
+    "user_created_time_ist": "2026-04-05T22:28:43.622105+05:30",
+    "created_by": "admin",
+    "created_username": "admin-linuxbasicslab-2037@oracle.com",
+    "lab_name": "Linux Basics Lab",
+    "lab_end_time": "2026-04-05T16:58:43.622088+00:00",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LAB_TERMINATED",
+    "actions_performed_by_user": "Terminated lab Linux Basics Lab",
+    "details": {
+      "status": "STARTED",
+      "lab_slug": "linux-basics-lab",
+      "lab_name": "Linux Basics Lab",
+      "oci_temp_user_id": "fbafb92c563c4b8ab7da4f7081f9873b",
+      "oci_username": "admin-linuxbasicslab-2037@oracle.com",
+      "oci_password": "vgX2gc!bQDqJCu#W",
+      "console_url": "https://cloud.oracle.com/",
+      "expires_at": "2026-04-05T17:28:32.872380+00:00",
+      "ttl_minutes": 30,
+      "points_awarded": 0,
+      "validated": false,
+      "started_at": "2026-04-05T16:58:32.872429+00:00"
+    }
+  },
+  {
+    "id": "602485b5-f011-41e6-baf6-319811656e29",
+    "user_created_time_utc": "2026-04-05T16:58:32.873260+00:00",
+    "user_created_time_ist": "2026-04-05T22:28:32.873260+05:30",
+    "created_by": "admin",
+    "created_username": "admin-linuxbasicslab-2037@oracle.com",
+    "lab_name": "Linux Basics Lab",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LAB_STARTED",
+    "actions_performed_by_user": "Started lab Linux Basics Lab",
+    "details": {
+      "status": "STARTED",
+      "lab_slug": "linux-basics-lab",
+      "lab_name": "Linux Basics Lab",
+      "oci_temp_user_id": "fbafb92c563c4b8ab7da4f7081f9873b",
+      "oci_username": "admin-linuxbasicslab-2037@oracle.com",
+      "oci_password": "vgX2gc!bQDqJCu#W",
+      "console_url": "https://cloud.oracle.com/",
+      "expires_at": "2026-04-05T17:28:32.872380+00:00",
+      "ttl_minutes": 30,
+      "points_awarded": 0,
+      "validated": false,
+      "started_at": "2026-04-05T16:58:32.872429+00:00"
+    }
+  },
+  {
+    "id": "e42ec1ec-d6bc-426a-a48e-03db3ca14fa7",
+    "user_created_time_utc": "2026-04-05T16:58:20.355427+00:00",
+    "user_created_time_ist": "2026-04-05T22:28:20.355427+05:30",
+    "created_by": "admin",
+    "created_username": "admin",
+    "lab_name": "N/A",
+    "lab_end_time": "N/A",
+    "sign_on_policy_matched": "Not documented in Oracle docs.",
+    "user_group": "Not documented in Oracle docs.",
+    "user_access_level": "Not documented in Oracle docs.",
+    "home_region": "Not documented in Oracle docs.",
+    "event_type": "APPLICATION_LOGIN",
+    "application_access_logs": "SUCCESS",
+    "event_name": "LOGIN_SUCCESS",
+    "actions_performed_by_user": "User login success",
+    "details": {}
+  },
+  {
     "id": "158dfa86-e631-45e4-b411-bf3ea66327de",
     "user_created_time_utc": "2026-04-03T17:08:35.510170+00:00",
     "user_created_time_ist": "2026-04-03T22:38:35.510170+05:30",

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link, useParams, useNavigate } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import AppLayout from "../../../components/layout/AppLayout";
 import HintModal from "../../../components/common/HintModal";
 import { labsCatalog } from "../data/labsCatalog";
@@ -41,7 +41,6 @@ function formatRemaining(seconds) {
 
 export default function LabDetailsPage() {
   const { labSlug } = useParams();
-  const navigate = useNavigate();
 
   const lab = useMemo(() => {
     return labsCatalog.find((item) => item.slug === labSlug);
@@ -107,11 +106,6 @@ export default function LabDetailsPage() {
   }
 
   const handleStartLab = async () => {
-    if (lab.routePath === "/scenarios/003") {
-      navigate("/scenarios/003");
-      return;
-    }
-
     if (!lab.backendSlug) {
       alert("This task is not active yet.");
       return;
@@ -287,38 +281,49 @@ export default function LabDetailsPage() {
           <div className="lab-credentials-grid">
             <div className="lab-info-box">
               <strong>OCI Username</strong>
-              <div className="lab-info-value">{launchResult.oci_username}</div>
+              <div className="lab-info-value">{launchResult.oci_username || "N/A"}</div>
             </div>
 
             <div className="lab-info-box">
-              <strong>OCI Password</strong>
-              <div className="lab-info-value">{launchResult.oci_password}</div>
+              <strong>OCI User ID</strong>
+              <div className="lab-info-value">{launchResult.oci_user_id || "N/A"}</div>
             </div>
 
             <div className="lab-info-box">
               <strong>Console URL</strong>
               <div className="lab-info-value">
-                <a href={launchResult.console_url} target="_blank" rel="noreferrer">
-                  {launchResult.console_url}
-                </a>
+                {launchResult.console_url ? (
+                  <a href={launchResult.console_url} target="_blank" rel="noreferrer">
+                    {launchResult.console_url}
+                  </a>
+                ) : (
+                  "N/A"
+                )}
               </div>
             </div>
 
             <div className="lab-info-box">
               <strong>Task Target User</strong>
               <div className="lab-info-value">
-                {launchResult.task_target_username || "reallabtestuser"}
+                {launchResult.task_target_username || "N/A"}
               </div>
             </div>
           </div>
 
           <div className="task-hint-box">
-            Create user{" "}
-            <strong>
-              {launchResult.task_target_username || "reallabtestuser"}
-            </strong>{" "}
-            in OCI, then come back and click Submit.
+            {launchResult.note ||
+              "Complete the task and click Submit to validate."}
           </div>
+
+          {launchResult.resource_preview &&
+          Object.keys(launchResult.resource_preview).length > 0 ? (
+            <div className="dashboard-panel" style={{ marginTop: "24px", padding: "18px" }}>
+              <h3 style={{ marginTop: 0 }}>OCI Resource Preview</h3>
+              <pre className="details-pre">
+                {JSON.stringify(launchResult.resource_preview, null, 2)}
+              </pre>
+            </div>
+          ) : null}
 
           <div className="lab-detail-actions">
             <button

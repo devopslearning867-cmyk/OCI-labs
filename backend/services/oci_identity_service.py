@@ -1,25 +1,13 @@
 import base64
-import os
 import random
 import secrets
 import string
 import threading
 from datetime import datetime, timedelta, timezone
-from pathlib import Path
 
 import requests
-from dotenv import load_dotenv
 
-BASE_DIR = Path(__file__).resolve().parent.parent
-load_dotenv(BASE_DIR / ".env", override=True)
-
-OCI_ID_DOMAIN_URL = os.getenv("OCI_ID_DOMAIN_URL", "").rstrip("/")
-OCI_CLIENT_ID = os.getenv("OCI_CLIENT_ID", "")
-OCI_CLIENT_SECRET = os.getenv("OCI_CLIENT_SECRET", "")
-OCI_GROUP_NAME = os.getenv("OCI_GROUP_NAME", "LabConsoleUsers")
-OCI_CONSOLE_URL = os.getenv("OCI_CONSOLE_URL", "https://cloud.oracle.com/")
-OCI_LAB_EMAIL_DOMAIN = os.getenv("OCI_LAB_EMAIL_DOMAIN", "lab.example.com")
-OCI_LAB_TTL_MINUTES = int(os.getenv("OCI_LAB_TTL_MINUTES", "30"))
+from services.runtime_config_service import get_runtime_value
 
 
 class OCIIdentityServiceError(Exception):
@@ -28,12 +16,24 @@ class OCIIdentityServiceError(Exception):
 
 class OCIIdentityService:
     @staticmethod
+    def _cfg():
+        return {
+            "domain_url": get_runtime_value("OCI_ID_DOMAIN_URL", "").rstrip("/"),
+            "client_id": get_runtime_value("OCI_CLIENT_ID", ""),
+            "client_secret": get_runtime_value("OCI_CLIENT_SECRET", ""),
+            "group_name": get_runtime_value("OCI_GROUP_NAME", "LabConsoleUsers"),
+            "console_url": get_runtime_value("OCI_CONSOLE_URL", "https://cloud.oracle.com/"),
+            "lab_email_domain": get_runtime_value("OCI_LAB_EMAIL_DOMAIN", "lab.example.com").replace("@", ""),
+            "lab_ttl_minutes": int(get_runtime_value("OCI_LAB_TTL_MINUTES", "30") or "30"),
+        }
+
+    @staticmethod
     def _check_config():
+        cfg = OCIIdentityService._cfg()
         required = {
-            "OCI_ID_DOMAIN_URL": OCI_ID_DOMAIN_URL,
-            "OCI_CLIENT_ID": OCI_CLIENT_ID,
-            "OCI_CLIENT_SECRET": OCI_CLIENT_SECRET,
-            "OCI_GROUP_NAME": OCI_GROUP_NAME,
+            "OCI_ID_DOMAIN_URL": cfg["domain_url"],
+            "OCI_CLIENT_ID": cfg["client_id"],
+            "OCI_CLIENT_SECRET": cfg["client_secret"],
         }
         missing = [key for key, value in required.items() if not value]
         if missing:
@@ -75,9 +75,10 @@ class OCIIdentityService:
     @staticmethod
     def get_access_token():
         OCIIdentityService._check_config()
+        cfg = OCIIdentityService._cfg()
 
         auth = base64.b64encode(
-            f"{OCI_CLIENT_ID}:{OCI_CLIENT_SECRET}".encode("utf-8")
+            f'{cfg["client_id"]}:{cfg["client_secret"]}'.encode("utf-8")
         ).decode("utf-8")
 
         headers = {
@@ -89,7 +90,7 @@ class OCIIdentityService:
 
         response = OCIIdentityService._request(
             method="POST",
-            url=f"{OCI_ID_DOMAIN_URL}/oauth2/v1/token",
+            url=f'{cfg["domain_url"]}/oauth2/v1/token',
             headers=headers,
             data=data,
         )
@@ -101,10 +102,11 @@ class OCIIdentityService:
 
     @staticmethod
     def _generate_lab_email(app_username, lab_slug):
+        cfg = OCIIdentityService._cfg()
         safe_user = "".join(ch.lower() for ch in app_username if ch.isalnum())
         suffix = random.randint(1000, 9999)
         safe_slug = "".join(ch.lower() for ch in lab_slug if ch.isalnum())
-        return f"{safe_user}-{safe_slug}-{suffix}@{OCI_LAB_EMAIL_DOMAIN}"
+        return f'{safe_user}-{safe_slug}-{suffix}@{cfg["lab_email_domain"]}'
 
     @staticmethod
     def _generate_password(length=16):
@@ -124,6 +126,8 @@ class OCIIdentityService:
 
     @staticmethod
     def create_user(token, user_email):
+        cfg = OCIIdentityService._cfg()
+
         headers = {
             "Authorization": f"Bearer {token}",
             "Content-Type": "application/scim+json",
@@ -148,13 +152,15 @@ class OCIIdentityService:
 
         return OCIIdentityService._request(
             method="POST",
-            url=f"{OCI_ID_DOMAIN_URL}/admin/v1/Users",
+            url=f'{cfg["domain_url"]}/admin/v1/Users',
             headers=headers,
             json_body=payload,
         )
 
     @staticmethod
     def set_password(token, user_id, password):
+        cfg = OCIIdentityService._cfg()
+
         headers = {
             "Authorization": f"Bearer {token}",
             "Content-Type": "application/json",
@@ -169,32 +175,35 @@ class OCIIdentityService:
 
         return OCIIdentityService._request(
             method="PUT",
-            url=f"{OCI_ID_DOMAIN_URL}/admin/v1/UserPasswordChanger/{user_id}",
+            url=f'{cfg["domain_url"]}/admin/v1/UserPasswordChanger/{user_id}',
             headers=headers,
             json_body=payload,
         )
 
     @staticmethod
     def get_group(token):
+        cfg = OCIIdentityService._cfg()
         headers = {"Authorization": f"Bearer {token}"}
-        filter_value = requests.utils.quote(f'displayName eq "{OCI_GROUP_NAME}"')
+        filter_value = requests.utils.quote(f'displayName eq "{cfg["group_name"]}"')
 
         response = OCIIdentityService._request(
             method="GET",
-            url=f"{OCI_ID_DOMAIN_URL}/admin/v1/Groups?filter={filter_value}",
+            url=f'{cfg["domain_url"]}/admin/v1/Groups?filter={filter_value}',
             headers=headers,
         )
 
         resources = response.get("Resources", [])
         if not resources:
             raise OCIIdentityServiceError(
-                f'OCI group "{OCI_GROUP_NAME}" not found.'
+                f'OCI group "{cfg["group_name"]}" not found.'
             )
 
         return resources[0]
 
     @staticmethod
     def add_user_to_group(token, group_id, user_id):
+        cfg = OCIIdentityService._cfg()
+
         headers = {
             "Authorization": f"Bearer {token}",
             "Content-Type": "application/scim+json",
@@ -213,19 +222,20 @@ class OCIIdentityService:
 
         return OCIIdentityService._request(
             method="PATCH",
-            url=f"{OCI_ID_DOMAIN_URL}/admin/v1/Groups/{group_id}",
+            url=f'{cfg["domain_url"]}/admin/v1/Groups/{group_id}',
             headers=headers,
             json_body=payload,
         )
 
     @staticmethod
     def find_user_by_username(token, username):
+        cfg = OCIIdentityService._cfg()
         headers = {"Authorization": f"Bearer {token}"}
         filter_value = requests.utils.quote(f'userName eq "{username}"')
 
         response = OCIIdentityService._request(
             method="GET",
-            url=f"{OCI_ID_DOMAIN_URL}/admin/v1/Users?filter={filter_value}",
+            url=f'{cfg["domain_url"]}/admin/v1/Users?filter={filter_value}&attributeSets=all',
             headers=headers,
         )
 
@@ -236,10 +246,21 @@ class OCIIdentityService:
         return resources[0]
 
     @staticmethod
+    def get_user_by_id(token, user_id):
+        cfg = OCIIdentityService._cfg()
+        headers = {"Authorization": f"Bearer {token}"}
+        return OCIIdentityService._request(
+            method="GET",
+            url=f'{cfg["domain_url"]}/admin/v1/Users/{user_id}?attributeSets=all',
+            headers=headers,
+        )
+
+    @staticmethod
     def list_users(token, count=100, attributes=None):
+        cfg = OCIIdentityService._cfg()
         headers = {"Authorization": f"Bearer {token}"}
 
-        url = f"{OCI_ID_DOMAIN_URL}/admin/v1/Users?count={count}"
+        url = f'{cfg["domain_url"]}/admin/v1/Users?count={count}'
         if attributes:
             attr_string = ",".join(attributes)
             url += f"&attributes={requests.utils.quote(attr_string)}"
@@ -249,16 +270,15 @@ class OCIIdentityService:
             url=url,
             headers=headers,
         )
-
         return response.get("Resources", [])
 
     @staticmethod
     def delete_user(token, user_id):
+        cfg = OCIIdentityService._cfg()
         headers = {"Authorization": f"Bearer {token}"}
-
         return OCIIdentityService._request(
             method="DELETE",
-            url=f"{OCI_ID_DOMAIN_URL}/admin/v1/Users/{user_id}?forceDelete=true",
+            url=f'{cfg["domain_url"]}/admin/v1/Users/{user_id}?forceDelete=true',
             headers=headers,
         )
 
@@ -281,6 +301,7 @@ class OCIIdentityService:
 
     @staticmethod
     def provision_temporary_console_user(app_username, lab_slug):
+        cfg = OCIIdentityService._cfg()
         token = OCIIdentityService.get_access_token()
 
         user_email = OCIIdentityService._generate_lab_email(app_username, lab_slug)
@@ -296,19 +317,19 @@ class OCIIdentityService:
             group = OCIIdentityService.get_group(token)
             OCIIdentityService.add_user_to_group(token, group["id"], user_id)
 
-            OCIIdentityService.schedule_delete(user_id, OCI_LAB_TTL_MINUTES)
+            OCIIdentityService.schedule_delete(user_id, cfg["lab_ttl_minutes"])
 
             expires_at = (
-                datetime.now(timezone.utc) + timedelta(minutes=OCI_LAB_TTL_MINUTES)
+                datetime.now(timezone.utc) + timedelta(minutes=cfg["lab_ttl_minutes"])
             ).isoformat()
 
             return {
                 "oci_username": user_email,
                 "oci_password": password,
-                "console_url": OCI_CONSOLE_URL,
+                "console_url": cfg["console_url"],
                 "user_id": user_id,
                 "expires_at": expires_at,
-                "ttl_minutes": OCI_LAB_TTL_MINUTES,
+                "ttl_minutes": cfg["lab_ttl_minutes"],
             }
         except Exception:
             if created_user and created_user.get("id"):
@@ -317,3 +338,58 @@ class OCIIdentityService:
                 except Exception:
                     pass
             raise
+
+    @staticmethod
+    def create_non_service_user_all_capabilities_false():
+        cfg = OCIIdentityService._cfg()
+        token = OCIIdentityService.get_access_token()
+
+        username = f"cf-rt-sa-lab{random.randint(100000, 999999)}"
+        email = f"{username}@anz.com"
+
+        payload = {
+            "schemas": [
+                "urn:ietf:params:scim:schemas:core:2.0:User",
+                "urn:ietf:params:scim:schemas:oracle:idcs:extension:user:User",
+                "urn:ietf:params:scim:schemas:oracle:idcs:extension:capabilities:User",
+            ],
+            "userName": username,
+            "name": {
+                "givenName": "Cloud",
+                "familyName": "RuntimeRestrictedUser",
+            },
+            "emails": [
+                {
+                    "primary": True,
+                    "value": email,
+                    "type": "work",
+                    "verified": False,
+                }
+            ],
+            "active": True,
+            "urn:ietf:params:scim:schemas:oracle:idcs:extension:user:User": {
+                "serviceUser": False,
+                "preferredUiLandingPage": "MyApps",
+            },
+            "urn:ietf:params:scim:schemas:oracle:idcs:extension:capabilities:User": {
+                "canUseApiKeys": False,
+                "canUseConsolePassword": False,
+                "canUseAuthTokens": False,
+                "canUseSmtpCredentials": False,
+                "canUseOAuth2ClientCredentials": False,
+                "canUseCustomerSecretKeys": False,
+                "canUseDbCredentials": False,
+            },
+        }
+
+        created_user = OCIIdentityService._request(
+            method="POST",
+            url=f'{cfg["domain_url"]}/admin/v1/Users?attributeSets=all',
+            headers={
+                "Authorization": f"Bearer {token}",
+                "Content-Type": "application/scim+json",
+            },
+            json_body=payload,
+        )
+
+        return created_user

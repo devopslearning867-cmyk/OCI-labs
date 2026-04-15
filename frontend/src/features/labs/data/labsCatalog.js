@@ -36,31 +36,33 @@ export const labsCatalog = [
     hintText:
       "Tip: Create exactly the username reallabtestuser. Do not terminate the lab until you submit successfully.",
   },
+
   {
-    slug: "iam-scim-provisioning-failure",
-    title: "SCIM provisioning failing (Entra → OCI)",
+    slug: "iam-service-user-lab",
+    title: "Create OCI User (serviceUser false, all capabilities false)",
     category: "IAM Domains",
     level: "Medium",
     status: "Ready",
-    backendSlug: null,
-    routePath: "/scenarios/003",
+    backendSlug: "service-user-lab",
+    routePath: "/labs/iam-service-user-lab",
     points: 10,
     shortDescription:
-      "Fix a pre-broken Entra provisioning configuration so the target user provisions into OCI Identity Domains.",
+      "Create a real OCI user where serviceUser is false and all capability flags are false.",
     taskObjective:
-      "Repair the broken SCIM provisioning setup in Entra and validate the result from the app.",
+      "Use the app to create a real OCI user with serviceUser=false and every capability flag set to false.",
     details: [
-      "Launch the scenario from the app.",
-      "Open the Entra enterprise application provisioning settings.",
-      "Fix the pre-broken provisioning issue.",
-      "Run provisioning or wait for sync.",
-      "Return to the app and click Validate.",
+      "Click Launch Task.",
+      "The application calls OCI Identity Domains and creates the real user.",
+      "Review the returned OCI user details in the app.",
+      "Click Submit to validate serviceUser=false and all capability flags=false.",
+      "Click Terminate to delete the user from OCI.",
     ],
     validationText:
-      "The app validates directly in OCI by checking whether the expected synchronized user exists.",
+      "The app validates directly in OCI that the created user exists, serviceUser=false, and every capability flag is false.",
     hintText:
-      "Check Provisioning Mode, Tenant URL, secret token, user/group assignment, and whether provisioning is started.",
+      "This lab creates the user directly through OCI API. You do not need to create the user manually in OCI Console.",
   },
+
   {
     slug: "linux-file-permissions-basics",
     title: "Linux file permissions basics",
@@ -78,6 +80,7 @@ export const labsCatalog = [
     validationText: "Validation flow will be added later.",
     hintText: "Coming soon.",
   },
+
   {
     slug: "devops-pipeline-env-check",
     title: "DevOps pipeline environment validation",
@@ -95,6 +98,7 @@ export const labsCatalog = [
     validationText: "Validation flow will be added later.",
     hintText: "Coming soon.",
   },
+
   {
     slug: "kubernetes-pod-debug",
     title: "Kubernetes pod debug",
@@ -112,6 +116,7 @@ export const labsCatalog = [
     validationText: "Validation flow will be added later.",
     hintText: "Coming soon.",
   },
+
   {
     slug: "docker-container-recovery",
     title: "Docker container recovery",
